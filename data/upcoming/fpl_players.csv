@@ -71,7 +71,7 @@ Bournemouth,Dennis,GK,u,0.0,Has joined MK Dons permanently,0,0,0,0,0.0
 Bournemouth,Hill,DEF,a,,,990,11,0,1,1.37
 Bournemouth,Truffert,DEF,a,,,983,11,0,1,1.21
 Bournemouth,Diakité,DEF,a,,,20,0,0,0,0.0
-Bournemouth,Milosavljević,DEF,i,0.0,Thigh injury - Unknown return date,0,0,0,0,0.0
+Bournemouth,Milosavljević,DEF,a,100.0,,0,0,0,0,0.0
 Bournemouth,Smith,DEF,a,,,933,11,0,0,1.04
 Bournemouth,J.Araujo,DEF,i,0.0,Thigh injury - Unknown return date,0,0,0,0,0.0
 Bournemouth,Soler,DEF,a,100.0,,6,0,0,0,0.0
@@ -113,7 +113,7 @@ Brentford,Janelt,MID,a,100.0,,891,10,3,0,1.35
 Brentford,Milambo,MID,i,0.0,Lack of match fitness - Expected back 5 Dec,0,0,0,0,0.0
 Brentford,Carvalho,MID,a,100.0,,12,0,2,0,1.25
 Brentford,Yarmoliuk,MID,a,100.0,,452,5,1,1,1.05
-Brentford,Dasilva,MID,i,0.0,Lack of match fitness - Expected back 5 Dec,0,0,0,0,0.0
+Brentford,Dasilva,MID,a,100.0,,0,0,0,0,0.0
 Brentford,Anthony,MID,a,,,553,6,1,4,2.69
 Brentford,Thiago,FWD,s,0.0,Suspended until 5 Dec,824,10,2,3,5.38
 Brentford,Furo,FWD,i,0.0,Unspecified injury - Unknown return date,0,0,0,0,0.0
@@ -138,7 +138,7 @@ Brighton,Minteh,MID,a,100.0,,31,0,0,0,0.02
 Brighton,Hinshelwood,MID,a,100.0,,180,1,3,0,2.59
 Brighton,Groß,MID,a,,,970,11,4,6,5.69
 Brighton,Georginio,FWD,a,100.0,,220,2,0,2,1.62
-Brighton,O'Riley,MID,a,,,10,0,0,0,0.29
+Brighton,O'Riley,MID,d,75.0,Ankle injury - 75% chance of playing,10,0,0,0,0.29
 Brighton,Gomez,MID,a,,,952,11,2,3,3.52
 Brighton,Buonanotte,MID,u,0.0,Has joined Elche on loan for the rest of the season,0,0,0,0,0.0
 Brighton,Ayari,MID,a,100.0,,807,10,3,1,3.11
@@ -160,39 +160,39 @@ Brighton,Cozier-Duberry,MID,u,0.0,Has joined Middlesbrough on loan for the rest 
 Brighton,Andrés,MID,a,100.0,,540,7,1,1,0.88
 Brighton,Azeez,MID,a,100.0,,0,0,0,0,0.0
 Brighton,Ibrahim,MID,a,,,0,0,0,0,0.0
-Chelsea,Martinez,GK,a,100.0,,614,7,0,0,0.03
-Chelsea,Rogers,MID,a,,,970,11,5,2,4.79
-Chelsea,Henderson,MID,a,100.0,,514,5,2,1,1.06
-Chelsea,Welbeck,FWD,a,100.0,,152,1,0,0,0.35
+Chelsea,Martinez,GK,a,100.0,,704,8,0,0,0.03
+Chelsea,Rogers,MID,a,,,1060,12,5,2,5.05
+Chelsea,Henderson,MID,a,100.0,,598,6,2,1,1.11
+Chelsea,Welbeck,FWD,a,100.0,,197,2,0,0,0.35
 Chelsea,Sánchez,GK,u,0.0,Has joined Como on loan for the rest of the season,90,1,0,0,0.01
 Chelsea,Jörgensen,GK,u,0.0,Has joined RC Strasbourg on loan for the rest of the season,0,0,0,0,0.0
 Chelsea,James,DEF,i,0.0,Knee injury - Unknown return date,292,3,0,0,0.59
 Chelsea,Chalobah,DEF,u,0.0,Has joined Como permanently,0,0,0,0,0.0
 Chelsea,Gusto,DEF,a,100.0,,322,3,0,0,0.5
-Chelsea,Fofana,DEF,a,100.0,,582,7,0,1,0.32
+Chelsea,Fofana,DEF,a,100.0,,637,8,0,1,0.32
 Chelsea,B.Badiashile,DEF,u,0.0,Has joined Napoli on loan for the rest of the season,0,0,0,0,0.0
 Chelsea,Hato,DEF,i,0.0,Back injury - Unknown return date,412,6,0,3,0.24
-Chelsea,Colwill,DEF,a,,,836,10,0,0,0.52
+Chelsea,Colwill,DEF,a,,,870,10,0,0,0.53
 Chelsea,M.Sarr,DEF,u,0.0,Has joined Real Sociedad on loan for the rest of the season,0,0,0,0,0.0
-Chelsea,Acheampong,DEF,a,100.0,,653,7,0,0,0.18
-Chelsea,Palestra,DEF,a,100.0,,178,2,0,0,0.15
-Chelsea,Palmer,MID,a,100.0,,968,11,3,4,3.83
-Chelsea,Neto,MID,a,,,764,9,3,1,2.93
+Chelsea,Acheampong,DEF,a,100.0,,737,8,0,0,0.18
+Chelsea,Palestra,DEF,a,100.0,,183,2,0,0,0.15
+Chelsea,Palmer,MID,a,100.0,,1058,12,3,4,3.86
+Chelsea,Neto,MID,a,,,854,10,3,3,3.28
 Chelsea,Estêvão,MID,a,,,241,2,0,0,1.16
 Chelsea,Gittens,MID,i,0.0,Ankle injury - Unknown return date,0,0,0,0,0.0
-Chelsea,Caicedo,MID,a,100.0,,461,6,0,0,0.15
-Chelsea,Lavia,MID,a,,,547,7,1,1,0.95
+Chelsea,Caicedo,MID,a,100.0,,551,7,0,0,0.16
+Chelsea,Lavia,MID,a,,,637,8,1,1,1.13
 Chelsea,D.Essugo,MID,u,0.0,Has joined RC Strasbourg on loan for the rest of the season,0,0,0,0,0.0
-Chelsea,Quenda,MID,a,100.0,,128,1,0,0,0.1
+Chelsea,Quenda,MID,a,100.0,,133,1,0,0,0.16
 Chelsea,João Pedro,FWD,i,0.0,Thigh injury - Unknown return date,521,6,5,3,3.36
 Chelsea,Marc Guiu,FWD,u,0.0,Has joined RB Leipzig permanently,0,0,0,0,0.0
 Chelsea,Mheuka,FWD,a,,,0,0,0,0,0.0
-Chelsea,Emegha,FWD,a,100.0,,66,1,1,0,0.06
+Chelsea,Emegha,FWD,a,100.0,,111,1,3,0,0.88
 Chelsea,Lacroix,DEF,i,0.0,Hamstring injury - Unknown return date,634,7,0,1,0.62
 Chelsea,Penders,GK,a,,,285,3,0,0,0.0
 Chelsea,Anselmino,DEF,a,100.0,,0,0,0,0,0.0
 Chelsea,Barco,MID,a,,,118,1,0,0,0.69
-Chelsea,Chavarria,DEF,a,100.0,,464,4,0,1,0.48
+Chelsea,Chavarria,DEF,a,100.0,,554,5,0,1,0.49
 Chelsea,Nicoll-Jazuli,MID,a,,,3,0,0,0,0.0
 Chelsea,Sharman-Lowe,GK,a,,,0,0,0,0,0.0
 Chelsea,Subuloye,DEF,a,,,0,0,0,0,0.0
@@ -214,7 +214,7 @@ Coventry,Amenda,DEF,i,0.0,Calf injury - Unknown return date,360,4,0,0,0.41
 Coventry,Rudoni,MID,a,100.0,,820,10,3,2,4.32
 Coventry,Grimes,MID,a,,,786,9,0,0,0.42
 Coventry,Sakamoto,MID,a,,,488,5,2,0,0.81
-Coventry,Mason-Clark,MID,d,75.0,Knee injury - 75% chance of playing,326,5,0,0,0.88
+Coventry,Mason-Clark,MID,a,100.0,,326,5,0,0,0.88
 Coventry,Eccles,MID,i,0.0,Ankle injury - Unknown return date,0,0,0,0,0.0
 Coventry,Torp,MID,a,,,297,3,0,1,0.61
 Coventry,Shepherd,MID,a,,,0,0,0,0,0.0
@@ -520,7 +520,7 @@ Man United,Mazraoui,DEF,a,100.0,,257,2,0,1,0.36
 Man United,Shaw,DEF,a,100.0,,425,5,0,1,0.62
 Man United,Amass,DEF,a,,,0,0,0,0,0.0
 Man United,Fredricson,DEF,u,0.0,Has joined Lausanne-Sport permanently,0,0,0,0,0.0
-Man United,B.Fernandes,MID,d,75.0,Illness - 75% chance of playing,900,10,4,2,6.68
+Man United,B.Fernandes,MID,a,100.0,,900,10,4,2,6.68
 Man United,Mbeumo,MID,a,,,913,11,4,1,5.92
 Man United,Cunha,MID,a,,,748,9,1,4,2.79
 Man United,Rashford,MID,i,0.0,Hip injury - Unknown return date,352,4,0,0,1.21
@@ -570,34 +570,34 @@ Newcastle,Pivas,DEF,a,,,0,0,0,0,0.0
 Newcastle,Salia,FWD,a,,,0,0,0,0,0.0
 Newcastle,Mills,MID,a,,,0,0,0,0,0.0
 Newcastle,Thompson,MID,a,,,0,0,0,0,0.0
-Nott'm Forest,Delap,FWD,a,,,768,9,3,0,3.75
-Nott'm Forest,Muñoz,DEF,a,,,717,8,0,1,1.83
-Nott'm Forest,Sels,GK,a,,,990,11,0,0,0.06
+Nott'm Forest,Delap,FWD,a,,,851,10,3,1,3.87
+Nott'm Forest,Muñoz,DEF,a,,,807,9,0,2,1.88
+Nott'm Forest,Sels,GK,a,,,1080,12,0,0,0.07
 Nott'm Forest,John,GK,a,,,0,0,0,0,0.0
-Nott'm Forest,N.Williams,DEF,a,100.0,,964,11,1,1,2.19
+Nott'm Forest,N.Williams,DEF,a,100.0,,1054,12,1,1,2.2
 Nott'm Forest,Morato,DEF,u,0.0,Has joined West Ham on loan for the rest of the season,0,0,0,0,0.0
-Nott'm Forest,Milenković,DEF,a,100.0,,630,7,0,0,0.35
-Nott'm Forest,Murillo,DEF,a,100.0,,989,11,0,1,1.95
+Nott'm Forest,Milenković,DEF,a,100.0,,720,8,0,0,0.35
+Nott'm Forest,Murillo,DEF,a,100.0,,1079,12,0,1,1.97
 Nott'm Forest,Aina,DEF,a,,,441,6,0,0,0.6
-Nott'm Forest,Jair Cunha,DEF,a,100.0,,804,9,1,0,0.77
+Nott'm Forest,Jair Cunha,DEF,a,100.0,,894,10,1,0,0.79
 Nott'm Forest,Savona,DEF,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Nott'm Forest,O.Richards,DEF,a,,,0,0,0,0,0.0
 Nott'm Forest,Abbott,DEF,u,0.0,Has joined Southampton on loan for the rest of the season,0,0,0,0,0.0
 Nott'm Forest,Netz,DEF,a,,,76,0,0,0,0.03
 Nott'm Forest,Bindon,DEF,u,0.0,Has joined Charlton Athletic on loan for the rest of the season,0,0,0,0,0.0
-Nott'm Forest,Gibbs-White,MID,a,100.0,,900,10,1,3,5.38
+Nott'm Forest,Gibbs-White,MID,a,100.0,,990,11,3,3,6.45
 Nott'm Forest,Hudson-Odoi,MID,a,100.0,,45,0,0,0,0.19
-Nott'm Forest,Ndoye,MID,a,100.0,,661,10,2,0,3.72
+Nott'm Forest,Ndoye,MID,a,100.0,,679,10,2,0,3.72
 Nott'm Forest,Hutchinson,MID,u,0.0,Has joined AC Milan on loan for the rest of the season,0,0,0,0,0.0
 Nott'm Forest,Bakwa,MID,u,0.0,Has joined Lille on loan for the rest of the season,0,0,0,0,0.0
-Nott'm Forest,McAtee,MID,a,,,905,11,0,0,3.05
+Nott'm Forest,McAtee,MID,a,,,995,12,0,0,3.22
 Nott'm Forest,Dominguez,MID,i,0.0,Muscular injury - Expected back 30 Dec,74,1,0,0,0.01
-Nott'm Forest,I.Sangaré,MID,a,100.0,,156,1,0,0,0.13
-Nott'm Forest,Yates,MID,a,100.0,,168,2,0,0,0.32
-Nott'm Forest,Wood,FWD,a,,,129,0,0,0,1.16
-Nott'm Forest,Igor Jesus,FWD,a,100.0,,305,2,1,0,1.97
+Nott'm Forest,I.Sangaré,MID,a,100.0,,162,1,0,0,0.13
+Nott'm Forest,Yates,MID,a,100.0,,169,2,0,0,0.32
+Nott'm Forest,Wood,FWD,a,,,135,0,0,0,1.16
+Nott'm Forest,Igor Jesus,FWD,a,100.0,,376,3,2,0,2.06
 Nott'm Forest,Kalimuendo,FWD,a,,,50,0,0,0,0.03
-Nott'm Forest,Schlager,MID,a,100.0,,801,9,0,1,1.11
+Nott'm Forest,Schlager,MID,a,100.0,,884,10,0,2,1.47
 Nott'm Forest,Diomande,DEF,a,,,343,4,0,0,0.25
 Nott'm Forest,Benda,GK,a,,,0,0,0,0,0.0
 Tottenham,Van Hecke,DEF,a,100.0,,990,11,2,0,2.54
