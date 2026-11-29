@@ -110,10 +110,10 @@ gameweek,kickoff,home_team,away_team,finished
 11,2026-11-22T16:30:00Z,Liverpool,Man United,True
 11,2026-11-23T20:00:00Z,Brentford,Everton,True
 12,2026-11-27T20:00:00Z,Nott'm Forest,Chelsea,True
-12,2026-11-28T15:00:00Z,Leeds,Coventry,False
-12,2026-11-28T15:00:00Z,Man United,Brentford,False
-12,2026-11-28T17:30:00Z,Ipswich,Aston Villa,False
-12,2026-11-29T12:00:00Z,Everton,Liverpool,False
+12,2026-11-28T15:00:00Z,Leeds,Coventry,True
+12,2026-11-28T15:00:00Z,Man United,Brentford,True
+12,2026-11-28T17:30:00Z,Ipswich,Aston Villa,True
+12,2026-11-29T12:00:00Z,Everton,Liverpool,True
 12,2026-11-29T14:05:00Z,Brighton,Newcastle,False
 12,2026-11-29T14:05:00Z,Crystal Palace,Hull,False
 12,2026-11-29T14:05:00Z,Fulham,Bournemouth,False
