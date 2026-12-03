@@ -120,14 +120,14 @@ gameweek,kickoff,home_team,away_team,finished
 12,2026-11-29T14:05:00Z,Sunderland,Tottenham,True
 12,2026-11-29T16:30:00Z,Arsenal,Man City,True
 13,2026-12-01T20:00:00Z,Coventry,Ipswich,True
-13,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,False
-13,2026-12-02T19:30:00Z,Hull,Nott'm Forest,False
-13,2026-12-02T19:30:00Z,Liverpool,Sunderland,False
-13,2026-12-02T19:30:00Z,Man City,Leeds,False
-13,2026-12-02T20:15:00Z,Aston Villa,Everton,False
-13,2026-12-02T20:15:00Z,Bournemouth,Brighton,False
-13,2026-12-02T20:15:00Z,Brentford,Arsenal,False
-13,2026-12-02T20:15:00Z,Newcastle,Man United,False
+13,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,True
+13,2026-12-02T19:30:00Z,Hull,Nott'm Forest,True
+13,2026-12-02T19:30:00Z,Liverpool,Sunderland,True
+13,2026-12-02T19:30:00Z,Man City,Leeds,True
+13,2026-12-02T20:15:00Z,Aston Villa,Everton,True
+13,2026-12-02T20:15:00Z,Bournemouth,Brighton,True
+13,2026-12-02T20:15:00Z,Brentford,Arsenal,True
+13,2026-12-02T20:15:00Z,Newcastle,Man United,True
 13,2026-12-03T20:00:00Z,Tottenham,Fulham,False
 14,2026-12-05T12:30:00Z,Chelsea,Liverpool,False
 14,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,False
