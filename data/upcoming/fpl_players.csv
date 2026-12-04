@@ -142,7 +142,7 @@ Brighton,O'Riley,MID,i,0.0,Ankle injury - Unknown return date,10,0,0,0,0.29
 Brighton,Gomez,MID,a,,,1097,13,2,3,4.13
 Brighton,Buonanotte,MID,u,0.0,Has joined Elche on loan for the rest of the season,0,0,0,0,0.0
 Brighton,Ayari,MID,a,100.0,,907,11,3,1,3.33
-Brighton,Wieffer,DEF,d,75.0,Ankle injury - 75% chance of playing,259,2,0,0,0.45
+Brighton,Wieffer,DEF,a,100.0,,259,2,0,0,0.45
 Brighton,Howell,MID,u,0.0,Has joined Leicester City on loan for the rest of the season,0,0,0,0,0.0
 Brighton,Watson,MID,u,0.0,Has joined Leicester City on loan for the rest of the season,0,0,0,0,0.0
 Brighton,Oriola,MID,a,,,0,0,0,0,0.0
@@ -496,7 +496,7 @@ Man City,Phillips,MID,u,0.0,Has joined Sheffield United on loan for the rest of 
 Man City,Mukasa,MID,u,0.0,has joined West Ham on loan for the rest of the seaon.,0,0,0,0,0.0
 Man City,Monga,MID,u,0.0,Has joined Swansea City on loan for the rest of the season,0,0,0,0,0.0
 Man City,Haaland,FWD,a,100.0,,1159,13,11,0,9.99
-Man City,Anderson,MID,d,75.0,Hip injury - 75% chance of playing,1040,12,1,1,2.46
+Man City,Anderson,MID,a,100.0,,1040,12,1,1,2.46
 Man City,Rulli,GK,a,,,0,0,0,0,0.0
 Man City,Bouaddi,MID,a,,,440,5,0,1,0.51
 Man City,McAidoo,MID,a,,,32,0,0,0,0.17
