@@ -451,7 +451,7 @@ Liverpool,Leoni,DEF,i,0.0,Knee injury - Expected back 12 Dec,0,0,0,0,0.0
 Liverpool,Tsimikas,DEF,a,,,137,2,0,0,0.18
 Liverpool,Ramsay,DEF,u,0.0,Has joined St Mirren on loan for the rest of the season,0,0,0,0,0.0
 Liverpool,Wirtz,MID,a,100.0,,1141,14,3,7,5.6
-Liverpool,Gakpo,MID,i,0.0,Calf injury - Expected back 12 Dec,601,7,1,3,3.15
+Liverpool,Gakpo,MID,d,50.0,Calf injury - 50% chance of playing,601,7,1,3,3.15
 Liverpool,Szoboszlai,MID,a,100.0,,931,11,3,1,4.75
 Liverpool,Ngumoha,MID,a,,,406,4,1,1,2.96
 Liverpool,Chiesa,MID,a,100.0,,2,0,0,0,0.0
@@ -525,7 +525,7 @@ Man United,Fredricson,DEF,u,0.0,Has joined Lausanne-Sport permanently,0,0,0,0,0.
 Man United,B.Fernandes,MID,a,100.0,,1170,13,5,4,8.31
 Man United,Mbeumo,MID,a,,,1078,12,4,2,7.71
 Man United,Cunha,MID,a,,,872,10,3,4,3.97
-Man United,Rashford,MID,i,0.0,Hip injury - Unknown return date,352,4,0,0,1.21
+Man United,Rashford,MID,d,75.0,Hip injury - 75% chance of playing,352,4,0,0,1.21
 Man United,Mount,MID,a,100.0,,286,2,0,0,1.54
 Man United,Amad,MID,a,100.0,,471,7,0,0,2.02
 Man United,Mainoo,MID,d,75.0,Illness - 75% chance of playing,832,9,0,1,1.35
