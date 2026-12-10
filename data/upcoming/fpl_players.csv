@@ -239,7 +239,7 @@ Crystal Palace,Henderson,GK,a,100.0,,810,9,0,0,0.0
 Crystal Palace,Benitez,GK,a,,,450,5,0,0,0.0
 Crystal Palace,Richards,DEF,a,,,1260,14,0,0,0.39
 Crystal Palace,Canvot,DEF,a,,,917,10,0,0,0.22
-Crystal Palace,Mitchell,DEF,d,75.0,Unspecified injury - 75% chance of playing,1098,13,2,0,1.87
+Crystal Palace,Mitchell,DEF,d,75.0,Knee injury - 75% chance of playing,1098,13,2,0,1.87
 Crystal Palace,Sosa,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season,0,0,0,0,0.0
 Crystal Palace,Chadi Riad,DEF,i,0.0,Knee injury - Unknown return date,72,1,0,0,0.01
 Crystal Palace,Mingueza,DEF,a,100.0,,321,4,0,0,0.13
@@ -262,11 +262,11 @@ Crystal Palace,Nketiah,FWD,a,100.0,,316,3,1,1,2.78
 Crystal Palace,Uche,FWD,u,0.0,has returned to Getafe CF,0,0,0,0,0.0
 Crystal Palace,McNeil,MID,a,,,536,6,0,0,1.27
 Crystal Palace,Matthews,GK,a,,,0,0,0,0,0.0
-Crystal Palace,Tomiyasu,DEF,d,50.0,Calf injury - 50% chance of playing,189,2,0,0,0.03
+Crystal Palace,Tomiyasu,DEF,a,100.0,,189,2,0,0,0.03
 Crystal Palace,Khalaili,DEF,a,100.0,,876,9,1,0,2.32
 Crystal Palace,Gozo,MID,a,,,36,0,0,0,0.47
 Crystal Palace,Ahanor,DEF,a,,,160,2,0,0,0.01
-Crystal Palace,Chilwell,DEF,a,100.0,,145,1,1,0,0.31
+Crystal Palace,Chilwell,DEF,d,75.0,Illness - 75% chance of playing,145,1,1,0,0.31
 Crystal Palace,Timber,MID,a,100.0,,598,7,0,2,0.89
 Crystal Palace,Osorio,MID,a,,,158,1,0,3,0.67
 Everton,Nørgaard,MID,i,0.0,Achilles injury - Unknown return date,10,0,0,0,0.0
@@ -352,12 +352,12 @@ Hull,Akintola,MID,u,0.0,Has joined Omonoia FC permanently,0,0,0,0,0.0
 Hull,Gyabi,MID,d,75.0,Thigh injury - 75% chance of playing,0,0,0,0,0.0
 Hull,Destan,FWD,u,0.0,Has joined Konyaspor permanently,0,0,0,0,0.0
 Hull,Burstow,FWD,u,0.0,Has joined Sheffield Wednesday on loan for the rest of the season,0,0,0,0,0.0
-Hull,Gelhardt,MID,i,0.0,Thigh injury - Expected back 14 Dec,128,1,1,0,1.32
+Hull,Gelhardt,MID,d,50.0,Thigh injury - 50% chance of playing,128,1,1,0,1.32
 Hull,Targett,DEF,i,0.0,Ankle injury - Unknown return date,5,0,0,0,0.0
 Hull,Morita,MID,i,0.0,Groin injury - Unknown return date,106,1,0,0,0.01
 Hull,Tzolakis,GK,a,,,1260,14,0,0,0.0
 Hull,Hjertø-Dahl,MID,a,,,56,0,0,0,0.14
-Hull,Stroud,MID,d,25.0,Calf injury - 25% chance of playing,700,10,0,1,0.5
+Hull,Stroud,MID,i,0.0,Calf injury - Unknown return date,700,10,0,1,0.5
 Hull,Herrington,DEF,a,,,443,4,0,0,0.08
 Hull,Mendy,DEF,a,100.0,,879,11,1,1,0.71
 Hull,Gourna-Douath,MID,a,100.0,,432,4,1,1,0.5
@@ -440,7 +440,7 @@ Liverpool,Woodman,GK,a,,,0,0,0,0,0.0
 Liverpool,Pecsi,GK,u,0.0,Has joined TSV Hartberg on loan for the rest of the season,0,0,0,0,0.0
 Liverpool,Jaros,GK,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Liverpool,Davies,GK,a,,,0,0,0,0,0.0
-Liverpool,Virgil,DEF,a,100.0,,1260,14,0,0,1.27
+Liverpool,Virgil,DEF,d,75.0,Knee injury - 75% chance of playing,1260,14,0,0,1.27
 Liverpool,Frimpong,DEF,a,100.0,,289,3,0,0,0.59
 Liverpool,Kerkez,DEF,a,,,1119,12,0,0,0.75
 Liverpool,Gomez,DEF,a,100.0,,26,0,0,0,0.1
@@ -547,7 +547,7 @@ Newcastle,Schär,DEF,a,100.0,,210,2,0,0,0.16
 Newcastle,Botman,DEF,a,,,631,7,1,0,0.43
 Newcastle,Burn,DEF,a,100.0,,632,7,0,0,0.68
 Newcastle,Hall,DEF,a,100.0,,1259,14,1,1,2.06
-Newcastle,Livramento,DEF,d,75.0,Hamstring injury - 75% chance of playing,183,2,0,1,0.03
+Newcastle,Livramento,DEF,i,0.0,Hamstring injury - Unknown return date,183,2,0,1,0.03
 Newcastle,A.Murphy,DEF,u,0.0,Has joined FC Kaiserslautern on loan for the rest of the season,0,0,0,0,0.0
 Newcastle,Barnes,MID,a,,,1246,14,6,3,6.24
 Newcastle,Elanga,MID,a,100.0,,629,7,2,1,2.07
@@ -626,7 +626,7 @@ Tottenham,Rowswell,DEF,a,,,0,0,0,0,0.0
 Tottenham,Souza,DEF,u,0.0,Has joined FC Porto on loan for the rest of the season,0,0,0,0,0.0
 Tottenham,Kudus,MID,a,100.0,,832,8,1,3,2.78
 Tottenham,Xavi,MID,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
-Tottenham,Tel,MID,i,0.0,Ankle injury - Unknown return date,477,6,1,0,1.19
+Tottenham,Tel,MID,a,100.0,,477,6,1,0,1.19
 Tottenham,Maddison,MID,a,100.0,,396,5,3,0,1.8
 Tottenham,Bentancur,MID,a,100.0,,586,6,0,0,0.7
 Tottenham,Odobert,MID,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
@@ -661,7 +661,7 @@ Sunderland,Meunier,DEF,s,0.0,Suspended until 20 Dec,635,9,0,1,1.15
 Sunderland,E.Le Fée,MID,i,0.0,Knee injury - Expected back 13 Dec,1021,12,3,1,5.94
 Sunderland,Diarra,MID,d,50.0,Muscular injury - 50% chance of playing,70,0,0,1,0.19
 Sunderland,Xhaka,MID,i,0.0,Calf injury - Unknown return date,813,10,0,1,1.97
-Sunderland,Sadiki,MID,a,,,1195,14,0,0,1.12
+Sunderland,Sadiki,MID,d,75.0,Unspecified injury - 75% chance of playing,1195,14,0,0,1.12
 Sunderland,Adingra,MID,u,0.0,Has joined Ajax on loan for the rest of the season,0,0,0,0,0.0
 Sunderland,Mundle,MID,i,0.0,Knee injury - Unknown return date,1,0,0,0,0.17
 Sunderland,Rigg,MID,a,,,430,5,0,0,0.66
