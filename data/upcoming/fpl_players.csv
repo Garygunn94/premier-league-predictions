@@ -94,32 +94,32 @@ Bournemouth,Silva,DEF,a,,,1260,14,0,0,2.55
 Bournemouth,Sanchez,DEF,i,0.0,Ankle injury - Unknown return date,18,0,0,0,0.0
 Bournemouth,Jebbison,FWD,a,,,31,0,0,0,0.1
 Bournemouth,Di Gregorio,GK,a,,,0,0,0,0,0.0
-Brentford,Kelleher,GK,a,,,1260,14,0,0,0.05
+Brentford,Kelleher,GK,a,,,1350,15,0,0,0.05
 Brentford,Valdimarsson,GK,a,,,0,0,0,0,0.0
 Brentford,Collins,DEF,i,0.0,Knee injury - Expected back 19 Dec,241,3,0,0,0.56
-Brentford,Van den Berg,DEF,a,100.0,,678,8,0,0,0.45
-Brentford,Lewis-Potter,MID,a,,,1080,14,4,1,4.31
-Brentford,Ajer,DEF,a,,,1260,14,2,0,1.65
-Brentford,Kayode,DEF,a,,,1101,13,1,1,2.28
+Brentford,Van den Berg,DEF,a,100.0,,768,9,0,0,0.45
+Brentford,Lewis-Potter,MID,a,,,1155,15,5,1,4.65
+Brentford,Ajer,DEF,d,75.0,Illness - 75% chance of playing,1260,14,2,0,1.65
+Brentford,Kayode,DEF,a,,,1191,14,1,1,2.42
 Brentford,Henry,DEF,i,0.0,Hip injury - Unknown return date,2,0,0,0,0.0
 Brentford,Hickey,DEF,i,0.0,Hamstring injury - Expected back 19 Dec,350,3,0,0,0.16
 Brentford,Ji-soo,DEF,a,,,0,0,0,0,0.0
 Brentford,Schuster,DEF,i,0.0,Knock - Unknown return date,298,3,0,1,0.64
-Brentford,Schade,MID,a,100.0,,951,10,4,2,4.5
-Brentford,O.Dango,MID,a,,,771,10,2,4,3.5
-Brentford,Damsgaard,MID,a,100.0,,685,7,0,1,2.56
-Brentford,Jensen,MID,a,100.0,,373,4,0,2,1.11
-Brentford,Janelt,MID,a,100.0,,1150,13,3,0,1.51
-Brentford,Milambo,MID,i,0.0,Lack of match fitness - Expected back 19 Dec,0,0,0,0,0.0
-Brentford,Carvalho,MID,a,100.0,,22,0,2,1,1.39
-Brentford,Yarmoliuk,MID,a,100.0,,500,5,1,1,1.06
+Brentford,Schade,MID,a,100.0,,980,10,4,2,4.56
+Brentford,O.Dango,MID,a,,,831,11,2,5,3.58
+Brentford,Damsgaard,MID,a,100.0,,771,8,0,1,3.13
+Brentford,Jensen,MID,a,100.0,,418,4,0,2,1.12
+Brentford,Janelt,MID,a,100.0,,1240,14,3,0,1.52
+Brentford,Milambo,MID,a,100.0,,0,0,0,0,0.0
+Brentford,Carvalho,MID,a,100.0,,25,0,2,1,1.83
+Brentford,Yarmoliuk,MID,d,75.0,Concussion - 75% chance of playing,545,6,1,2,1.12
 Brentford,Dasilva,MID,a,100.0,,0,0,0,0,0.0
-Brentford,Anthony,MID,a,,,783,9,1,4,3.51
-Brentford,Thiago,FWD,a,100.0,,914,11,3,3,6.66
+Brentford,Anthony,MID,a,,,873,10,2,4,4.47
+Brentford,Thiago,FWD,a,100.0,,1004,12,3,3,7.22
 Brentford,Furo,FWD,d,25.0,Foot injury - 25% chance of playing,0,0,0,0,0.0
 Brentford,Wilson,FWD,i,0.0,Ankle injury - Expected back 19 Dec,199,2,2,0,1.1
-Brentford,M.Sangaré,MID,a,,,841,10,0,2,1.5
-Brentford,Diouf,DEF,a,,,238,1,0,0,0.36
+Brentford,M.Sangaré,MID,a,,,931,11,0,2,1.58
+Brentford,Diouf,DEF,a,,,252,1,0,0,0.36
 Brentford,Nunes,MID,a,,,0,0,0,0,0.0
 Brentford,Fredrick,DEF,a,,,0,0,0,0,0.0
 Brentford,Balcombe,GK,a,,,0,0,0,0,0.0
@@ -160,39 +160,39 @@ Brighton,Cozier-Duberry,MID,u,0.0,Has joined Middlesbrough on loan for the rest 
 Brighton,Andrés,MID,s,0.0,Suspended until 20 Dec,810,10,1,1,1.12
 Brighton,Azeez,MID,a,100.0,,11,0,0,0,0.0
 Brighton,Ibrahim,MID,a,,,0,0,0,0,0.0
-Chelsea,Martinez,GK,a,100.0,,884,10,0,0,0.04
-Chelsea,Rogers,MID,a,,,1240,14,5,2,5.94
-Chelsea,Henderson,MID,a,100.0,,659,7,2,1,1.13
-Chelsea,Welbeck,FWD,a,100.0,,271,3,0,0,0.58
+Chelsea,Martinez,GK,a,100.0,,974,11,0,0,0.04
+Chelsea,Rogers,MID,a,,,1330,15,6,2,6.08
+Chelsea,Henderson,MID,a,100.0,,683,7,2,1,1.13
+Chelsea,Welbeck,FWD,a,100.0,,310,3,0,0,0.58
 Chelsea,Sánchez,GK,u,0.0,Has joined Como on loan for the rest of the season,90,1,0,0,0.01
 Chelsea,Jörgensen,GK,u,0.0,Has joined RC Strasbourg on loan for the rest of the season,0,0,0,0,0.0
 Chelsea,James,DEF,i,0.0,Knee injury - Unknown return date,292,3,0,0,0.59
 Chelsea,Chalobah,DEF,u,0.0,Has joined Como permanently,0,0,0,0,0.0
-Chelsea,Gusto,DEF,a,100.0,,400,4,0,0,0.66
+Chelsea,Gusto,DEF,a,100.0,,414,4,0,0,0.66
 Chelsea,Fofana,DEF,a,100.0,,637,8,0,1,0.32
 Chelsea,B.Badiashile,DEF,u,0.0,Has joined Napoli on loan for the rest of the season,0,0,0,0,0.0
 Chelsea,Hato,DEF,i,0.0,Back injury - Unknown return date,412,6,0,3,0.24
-Chelsea,Colwill,DEF,a,,,1050,12,1,0,0.91
+Chelsea,Colwill,DEF,a,,,1140,13,2,0,2.0
 Chelsea,M.Sarr,DEF,u,0.0,Has joined Real Sociedad on loan for the rest of the season,0,0,0,0,0.0
-Chelsea,Acheampong,DEF,a,100.0,,855,9,0,1,0.33
-Chelsea,Palestra,DEF,a,100.0,,255,3,0,0,0.28
-Chelsea,Palmer,MID,a,100.0,,1230,14,3,5,5.03
-Chelsea,Neto,MID,a,,,1026,12,3,4,4.11
-Chelsea,Estêvão,MID,a,,,276,2,2,0,1.51
+Chelsea,Acheampong,DEF,a,100.0,,945,10,0,1,0.33
+Chelsea,Palestra,DEF,a,100.0,,330,4,0,0,0.3
+Chelsea,Palmer,MID,a,100.0,,1320,15,4,5,5.32
+Chelsea,Neto,MID,a,,,1116,13,3,6,4.61
+Chelsea,Estêvão,MID,a,,,290,2,2,0,1.51
 Chelsea,Gittens,MID,a,100.0,,0,0,0,0,0.0
-Chelsea,Caicedo,MID,a,100.0,,731,9,1,1,0.83
-Chelsea,Lavia,MID,a,,,802,10,1,1,1.2
+Chelsea,Caicedo,MID,a,100.0,,806,10,1,1,0.85
+Chelsea,Lavia,MID,a,,,892,11,1,1,1.22
 Chelsea,D.Essugo,MID,u,0.0,Has joined RC Strasbourg on loan for the rest of the season,0,0,0,0,0.0
 Chelsea,Quenda,MID,a,100.0,,133,1,0,0,0.16
 Chelsea,João Pedro,FWD,i,0.0,Thigh injury - Unknown return date,521,6,5,3,3.36
 Chelsea,Marc Guiu,FWD,u,0.0,Has joined RB Leipzig permanently,0,0,0,0,0.0
 Chelsea,Mheuka,FWD,a,,,0,0,0,0,0.0
-Chelsea,Emegha,FWD,a,100.0,,230,2,4,0,3.14
+Chelsea,Emegha,FWD,d,50.0,Hamstring injury - 50% chance of playing,255,3,4,0,3.14
 Chelsea,Lacroix,DEF,a,100.0,,634,7,0,1,0.62
 Chelsea,Penders,GK,a,,,285,3,0,0,0.0
 Chelsea,Anselmino,DEF,i,0.0,Thigh injury - Unknown return date,0,0,0,0,0.0
 Chelsea,Barco,MID,a,,,131,1,0,1,0.81
-Chelsea,Chavarria,DEF,a,100.0,,727,7,0,1,0.72
+Chelsea,Chavarria,DEF,a,100.0,,817,8,0,1,0.72
 Chelsea,Nicoll-Jazuli,MID,a,,,3,0,0,0,0.0
 Chelsea,Sharman-Lowe,GK,a,,,0,0,0,0,0.0
 Chelsea,Subuloye,DEF,a,,,0,0,0,0,0.0
@@ -295,35 +295,36 @@ Everton,Barry,FWD,a,,,1180,14,7,2,9.75
 Everton,Maitland-Niles,DEF,a,,,374,5,1,1,0.81
 Everton,Graham,MID,a,,,0,0,0,0,0.0
 Everton,G. Pickford,GK,a,,,0,0,0,0,0.0
-Fulham,Leno,GK,a,,,1260,14,0,0,0.0
+Fulham,Leno,GK,a,,,1350,15,0,0,0.0
 Fulham,Lecomte,GK,i,0.0,Achilles injury - Unknown return date,0,0,0,0,0.0
 Fulham,McNally,GK,u,0.0,Has joined York City on loan for the rest of the season,0,0,0,0,0.0
-Fulham,Andersen,DEF,a,100.0,,190,2,0,0,0.1
-Fulham,Robinson,DEF,a,100.0,,1019,11,0,1,1.16
-Fulham,J.Cuenca,DEF,a,,,90,1,0,0,0.03
-Fulham,Tete,DEF,a,100.0,,435,4,1,0,0.6
-Fulham,Bassey,DEF,s,0.0,Suspended until 19 Dec,1260,14,0,1,0.64
-Fulham,Castagne,DEF,a,,,823,10,0,2,1.78
-Fulham,Iwobi,MID,a,,,1058,13,1,1,4.86
+Fulham,Andersen,DEF,a,100.0,,213,2,0,0,0.12
+Fulham,Robinson,DEF,a,100.0,,1109,12,0,1,1.29
+Fulham,J.Cuenca,DEF,a,,,156,2,0,0,0.04
+Fulham,Tete,DEF,a,100.0,,511,5,1,0,0.84
+Fulham,Bassey,DEF,a,100.0,,1260,14,0,1,0.64
+Fulham,Castagne,DEF,a,,,836,10,0,2,1.78
+Fulham,Iwobi,MID,a,,,1134,14,1,1,4.91
 Fulham,Smith Rowe,MID,i,0.0,Hip injury - Unknown return date,41,0,0,0,0.08
-Fulham,Kevin,MID,a,,,151,0,0,0,0.73
+Fulham,Kevin,MID,a,,,227,1,0,0,0.76
 Fulham,Bobb,MID,i,0.0,Groin injury - Expected back 16 Jan,805,11,1,1,3.89
-Fulham,Berge,MID,a,,,1096,12,0,1,1.37
-Fulham,Cairney,MID,a,100.0,,91,0,0,0,0.23
+Fulham,Berge,MID,a,,,1186,13,0,1,1.94
+Fulham,Cairney,MID,a,100.0,,114,0,0,0,0.36
 Fulham,King,MID,i,0.0,Ankle injury - Expected back 16 Jan,1063,13,2,2,3.77
 Fulham,Sessegnon,DEF,i,0.0,Thigh injury - Unknown return date,402,5,1,0,0.98
 Fulham,Reed,MID,a,,,0,0,0,0,0.0
-Fulham,Muniz,FWD,a,,,429,4,4,1,2.75
+Fulham,Muniz,FWD,a,,,519,5,4,1,3.38
 Fulham,Kusi-Asare,FWD,a,,,0,0,0,0,0.0
-Fulham,Gonzalo,FWD,a,,,910,11,1,0,4.84
-Fulham,Palacios,MID,a,,,382,4,1,1,1.21
-Fulham,Charles,MID,a,,,1081,12,0,1,2.21
+Fulham,Gonzalo,FWD,a,,,948,11,1,0,5.37
+Fulham,Palacios,MID,a,,,433,5,1,1,1.48
+Fulham,Charles,MID,a,,,1147,13,0,1,2.46
 Fulham,De Fougerolles,DEF,u,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.,0,0,0,0,0.0
-Fulham,Zepa,MID,a,,,0,0,0,0,0.0
+Fulham,Zepa,MID,a,,,13,0,0,0,0.24
 Fulham,Larsson,MID,i,0.0,Muscular injury - Expected back 26 Dec,203,2,1,0,1.05
-Fulham,Ángel,MID,a,,,19,0,0,0,0.0
-Fulham,Affengruber,DEF,a,100.0,,990,11,0,0,0.88
+Fulham,Ángel,MID,a,,,32,0,0,0,0.03
+Fulham,Affengruber,DEF,a,100.0,,1080,12,0,0,0.9
 Fulham,Kaiser,GK,a,,,0,0,0,0,0.0
+Fulham,Casey,MID,a,,,0,0,0,0,0.0
 Hull,Iroegbunam,MID,i,0.0,Hamstring injury - Unknown return date,405,4,1,1,0.68
 Hull,Phillips,GK,a,,,0,0,0,0,0.0
 Hull,Butland,GK,a,100.0,,0,0,0,0,0.0
@@ -367,25 +368,25 @@ Hull,Vaz,FWD,a,100.0,,50,0,0,0,0.01
 Hull,Norton-Cuffy,DEF,a,100.0,,348,3,0,0,0.13
 Hull,Thomas,MID,a,,,552,6,1,1,1.68
 Hull,Mouzakitis,MID,a,,,18,0,0,0,0.01
-Ipswich,Diop,DEF,a,,,1260,14,0,0,0.3
-Ipswich,Lukić,MID,a,100.0,,829,10,0,1,0.54
-Ipswich,Walton,GK,a,,,900,10,0,0,0.04
+Ipswich,Diop,DEF,a,,,1305,15,0,0,0.3
+Ipswich,Lukić,MID,a,100.0,,874,11,0,1,0.54
+Ipswich,Walton,GK,a,,,990,11,0,0,0.04
 Ipswich,Palmer,GK,a,,,0,0,0,0,0.0
 Ipswich,Button,GK,a,,,0,0,0,0,0.0
-Ipswich,Kipré,DEF,a,,,2,0,0,0,0.02
-Ipswich,O'Shea,DEF,a,,,1260,14,1,0,0.92
-Ipswich,Davis,DEF,a,100.0,,1252,14,3,2,2.71
-Ipswich,Greaves,DEF,a,,,544,6,0,0,0.11
+Ipswich,Kipré,DEF,a,,,47,0,0,0,0.04
+Ipswich,O'Shea,DEF,a,,,1350,15,1,0,1.06
+Ipswich,Davis,DEF,a,100.0,,1342,15,3,2,2.84
+Ipswich,Greaves,DEF,a,,,634,7,0,0,0.2
 Ipswich,Johnson,DEF,u,0.0,Has joined Stoke City on loan for the rest of the season,0,0,0,0,0.0
 Ipswich,Furlong,DEF,i,0.0,Knee injury - Unknown return date,107,1,0,0,0.0
-Ipswich,Núñez,MID,a,,,140,2,0,0,0.08
-Ipswich,Matusiwa,MID,a,100.0,,63,0,0,1,0.0
+Ipswich,Núñez,MID,a,,,142,2,0,0,0.12
+Ipswich,Matusiwa,MID,a,100.0,,108,0,0,1,0.03
 Ipswich,Burns,MID,u,0.0,Has joined Leicester City permanently,0,0,0,0,0.0
 Ipswich,Taylor,MID,a,100.0,,0,0,0,0,0.0
-Ipswich,Clarke,MID,a,,,450,3,2,2,1.89
+Ipswich,Clarke,MID,a,,,467,3,2,2,2.09
 Ipswich,Ogbene,MID,u,0.0,Has joined Lincoln City on loan until January,0,0,0,0,0.0
-Ipswich,Fatawu,MID,a,100.0,,814,10,0,2,2.32
-Ipswich,Emersonn,FWD,a,100.0,,885,13,3,1,3.73
+Ipswich,Fatawu,MID,a,100.0,,904,11,0,2,2.97
+Ipswich,Emersonn,FWD,a,100.0,,930,14,3,1,3.73
 Ipswich,Hirst,FWD,u,0.0,Has joined Stoke City permanently,0,0,0,0,0.0
 Ipswich,Philogene,MID,a,100.0,,368,5,0,0,0.37
 Ipswich,Szmodics,MID,u,0.0,Has joined Derby County on loan for the rest of the season,0,0,0,0,0.0
@@ -397,98 +398,99 @@ Ipswich,Mehmeti,MID,a,,,0,0,0,0,0.0
 Ipswich,Van Oevelen,GK,u,0.0,Has joined Valencia on loan for the rest of the season,0,0,0,0,0.0
 Ipswich,Maeda,MID,a,,,591,7,1,0,1.32
 Ipswich,Scherpen,GK,a,,,360,4,0,0,0.01
-Ipswich,Florentino,MID,a,100.0,,550,6,2,0,0.73
-Ipswich,Enciso,MID,a,100.0,,1158,14,2,3,5.35
-Ipswich,Ouattara,DEF,a,,,897,10,1,3,0.82
+Ipswich,Florentino,MID,a,100.0,,637,7,2,0,0.74
+Ipswich,Enciso,MID,a,100.0,,1230,15,2,3,5.69
+Ipswich,Ouattara,DEF,a,,,987,11,1,3,0.83
 Ipswich,Humphreys,MID,u,0.0,Has joined Huddersfield Town on loan for the rest of the season,0,0,0,0,0.0
 Ipswich,Palacios,MID,i,0.0,Hamstring injury - Unknown return date,868,10,0,0,0.46
-Ipswich,Flemming,FWD,a,,,293,1,2,0,1.97
-Leeds,Wilson,MID,a,100.0,,405,3,0,1,0.83
+Ipswich,Flemming,FWD,a,,,338,1,2,0,2.12
+Leeds,Wilson,MID,a,100.0,,482,4,0,1,1.14
 Leeds,Perri,GK,u,0.0,Has joined Torino on loan for the rest of the season,0,0,0,0,0.0
 Leeds,Bijol,DEF,a,,,259,3,0,0,0.13
 Leeds,Rodon,DEF,a,100.0,,218,3,0,0,0.16
-Leeds,Bogle,DEF,a,100.0,,1075,13,2,1,3.52
-Leeds,Gudmundsson,DEF,a,100.0,,893,11,0,2,0.85
-Leeds,Justin,DEF,a,,,1181,14,1,0,2.23
+Leeds,Bogle,DEF,a,100.0,,1165,14,2,1,3.7
+Leeds,Gudmundsson,DEF,a,100.0,,983,12,0,2,0.96
+Leeds,Justin,DEF,a,,,1271,15,1,0,2.23
 Leeds,Bornauw,DEF,u,0.0,Has joined Hamburg SV on loan for the rest of the season,0,0,0,0,0.0
-Leeds,Muharemović,DEF,a,,,1260,14,0,2,1.16
-Leeds,Stach,MID,d,75.0,Hip injury - 75% chance of playing,771,7,1,0,2.25
+Leeds,Muharemović,DEF,a,,,1350,15,0,2,1.49
+Leeds,Stach,MID,a,100.0,,771,7,1,0,2.25
 Leeds,Okafor,MID,i,0.0,Thigh injury - Expected back 1 Jan,735,10,4,0,2.11
 Leeds,Aaronson,MID,i,0.0,Foot injury - Unknown return date,379,3,1,0,0.29
-Leeds,Ampadu,MID,a,,,1260,14,0,3,1.47
-Leeds,Longstaff,MID,a,,,402,5,2,1,1.69
+Leeds,Ampadu,MID,a,,,1350,15,0,3,1.58
+Leeds,Longstaff,MID,a,,,492,6,2,1,1.76
 Leeds,Gnonto,MID,u,0.0,Has joined ACF Fiorentina on loan for the rest of the season,0,0,0,0,0.0
 Leeds,Harrison,MID,u,0.0,Has joined New England Revolution permanently,0,0,0,0,0.0
-Leeds,James,MID,d,50.0,Hamstring injury - 50% chance of playing,161,1,0,0,0.46
-Leeds,Gruev,MID,a,100.0,,1,0,0,0,0.0
-Leeds,Tanaka,MID,a,,,907,12,0,2,2.03
-Leeds,Calvert-Lewin,FWD,a,100.0,,1209,14,7,2,7.76
-Leeds,Nmecha,FWD,d,75.0,Illness - 75% chance of playing,244,1,0,2,1.14
+Leeds,James,MID,a,100.0,,161,1,0,0,0.46
+Leeds,Gruev,MID,a,100.0,,11,0,0,0,0.0
+Leeds,Tanaka,MID,a,,,986,13,0,2,2.27
+Leeds,Calvert-Lewin,FWD,a,100.0,,1299,15,7,2,8.31
+Leeds,Nmecha,FWD,a,100.0,,256,1,0,2,1.14
 Leeds,Piroe,FWD,u,0.0,Has joined West Ham United on loan for the rest of the season,0,0,0,0,0.0
 Leeds,Mateo Joseph,FWD,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
-Leeds,Trafford,GK,a,,,1260,14,0,0,0.02
-Leeds,Elvedi,DEF,a,100.0,,1028,11,0,1,1.61
+Leeds,Trafford,GK,a,,,1350,15,0,0,0.02
+Leeds,Elvedi,DEF,a,100.0,,1118,12,0,1,1.62
 Leeds,Lienou,DEF,a,,,0,0,0,0,0.0
 Leeds,Cresswell,MID,a,,,0,0,0,0,0.0
 Leeds,Cairns,GK,a,,,0,0,0,0,0.0
 Leeds,Zetterer,GK,a,,,0,0,0,0,0.0
 Leeds,Bard,DEF,a,,,161,1,0,0,0.04
 Leeds,Bahoya,MID,a,100.0,,11,0,0,0,0.05
-Liverpool,A.Becker,GK,a,,,1260,14,0,0,0.01
+Liverpool,A.Becker,GK,a,,,1350,15,0,0,0.01
 Liverpool,Mamardashvili,GK,a,,,0,0,0,0,0.0
 Liverpool,Woodman,GK,a,,,0,0,0,0,0.0
 Liverpool,Pecsi,GK,u,0.0,Has joined TSV Hartberg on loan for the rest of the season,0,0,0,0,0.0
 Liverpool,Jaros,GK,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Liverpool,Davies,GK,a,,,0,0,0,0,0.0
 Liverpool,Virgil,DEF,d,50.0,Knee injury - 50% chance of playing,1260,14,0,0,1.27
-Liverpool,Frimpong,DEF,a,100.0,,289,3,0,0,0.59
-Liverpool,Kerkez,DEF,a,,,1119,12,0,0,0.75
-Liverpool,Gomez,DEF,a,100.0,,26,0,0,0,0.1
+Liverpool,Frimpong,DEF,a,100.0,,299,3,0,0,0.92
+Liverpool,Kerkez,DEF,a,,,1209,13,0,0,0.84
+Liverpool,Gomez,DEF,a,100.0,,105,1,0,0,0.11
 Liverpool,Bradley,DEF,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Liverpool,Lucky,DEF,a,,,0,0,0,0,0.0
-Liverpool,Jacquet,DEF,a,100.0,,1222,14,0,0,1.25
+Liverpool,Jacquet,DEF,a,100.0,,1312,15,0,0,1.41
 Liverpool,Leoni,DEF,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Liverpool,Tsimikas,DEF,a,,,137,2,0,0,0.18
 Liverpool,Ramsay,DEF,u,0.0,Has joined St Mirren on loan for the rest of the season,0,0,0,0,0.0
-Liverpool,Wirtz,MID,a,100.0,,1141,14,3,7,5.6
-Liverpool,Gakpo,MID,a,100.0,,601,7,1,3,3.15
-Liverpool,Szoboszlai,MID,a,100.0,,931,11,3,1,4.75
-Liverpool,Ngumoha,MID,a,,,406,4,1,1,2.96
+Liverpool,Wirtz,MID,a,100.0,,1231,15,3,7,7.01
+Liverpool,Gakpo,MID,a,100.0,,691,8,1,3,3.54
+Liverpool,Szoboszlai,MID,a,100.0,,1021,12,3,1,5.41
+Liverpool,Ngumoha,MID,a,,,433,4,1,1,2.98
 Liverpool,Chiesa,MID,a,100.0,,2,0,0,0,0.0
 Liverpool,Gravenberch,MID,i,0.0,Foot injury - Unknown return date,341,4,0,1,0.34
-Liverpool,Mac Allister,MID,s,0.0,Suspended until 19 Dec,1007,11,1,1,2.72
+Liverpool,Mac Allister,MID,a,100.0,,1007,11,1,1,2.72
 Liverpool,C.Jones,MID,u,0.0,Has joined Internazionale permanently,0,0,0,0,0.0
 Liverpool,Endo,MID,a,100.0,,0,0,0,0,0.0
-Liverpool,Nyoni,MID,a,,,360,2,0,0,0.64
+Liverpool,Nyoni,MID,a,,,450,3,0,0,0.72
 Liverpool,Bajcetic,MID,u,0.0,Has joined Celta Vigo permanently,0,0,0,0,0.0
-Liverpool,Munoz,MID,a,100.0,,656,7,3,2,2.35
+Liverpool,Munoz,MID,a,100.0,,718,8,3,2,2.65
 Liverpool,McConnell,MID,a,,,1,0,0,0,0.0
-Liverpool,Isak,FWD,a,100.0,,1074,13,7,1,8.14
+Liverpool,Isak,FWD,a,100.0,,1153,14,7,1,8.29
 Liverpool,Ekitiké,FWD,i,0.0,Achilles injury - Unknown return date,0,0,0,0,0.0
-Liverpool,Koumas,MID,a,,,174,1,0,0,0.57
+Liverpool,Koumas,MID,a,,,184,1,0,0,0.94
 Liverpool,Danns,FWD,a,100.0,,0,0,0,0,0.0
 Liverpool,Elliott,MID,u,0.0,Has joined Valencia on loan for the rest of the season,0,0,0,0,0.0
-Liverpool,Araujo,DEF,a,,,929,11,0,0,1.58
-Liverpool,Barcola,MID,s,0.0,Suspended until 19 Dec,809,10,1,4,4.49
+Liverpool,Araujo,DEF,a,,,1019,12,0,0,1.75
+Liverpool,Barcola,MID,a,100.0,,809,10,1,4,4.49
 Liverpool,Chambers,DEF,a,,,0,0,0,0,0.0
-Man City,Enzo,MID,a,,,837,10,3,0,4.08
-Man City,Ndiaye,MID,a,,,1034,13,0,5,4.05
-Man City,Donnarumma,GK,a,,,1260,14,0,0,0.0
+Liverpool,Ndiaye,DEF,a,,,0,0,0,0,0.0
+Man City,Enzo,MID,a,,,927,11,3,0,4.22
+Man City,Ndiaye,MID,a,,,1079,13,1,5,5.18
+Man City,Donnarumma,GK,a,,,1350,15,0,0,0.0
 Man City,Bettinelli,GK,a,,,0,0,0,0,0.0
 Man City,O'Reilly,DEF,a,100.0,,543,6,0,1,2.26
-Man City,Guéhi,DEF,a,100.0,,1080,13,1,1,1.84
+Man City,Guéhi,DEF,a,100.0,,1170,14,1,1,1.85
 Man City,Matheus N.,DEF,a,100.0,,783,8,0,0,0.81
-Man City,Rúben,DEF,a,,,1080,12,0,0,1.83
-Man City,Gvardiol,DEF,a,100.0,,916,10,1,5,2.08
+Man City,Rúben,DEF,a,,,1170,13,0,0,1.84
+Man City,Gvardiol,DEF,a,100.0,,1006,11,1,6,2.37
 Man City,Aït-Nouri,DEF,a,,,0,0,0,0,0.0
-Man City,Khusanov,DEF,a,100.0,,822,9,0,0,0.49
+Man City,Khusanov,DEF,a,100.0,,912,10,0,0,0.51
 Man City,Alleyne,DEF,u,0.0,Has joined Burnley on loan for the rest of the season,0,0,0,0,0.0
 Man City,Lewis,DEF,a,,,101,1,0,0,0.2
 Man City,Vitor Reis,DEF,a,,,1,0,0,0,0.0
-Man City,Semenyo,MID,a,100.0,,646,7,2,3,2.35
+Man City,Semenyo,MID,a,100.0,,691,8,2,3,2.61
 Man City,Foden,MID,a,100.0,,488,5,1,2,4.34
-Man City,Cherki,MID,a,,,595,7,5,2,3.92
-Man City,Doku,MID,a,100.0,,656,7,1,3,3.2
+Man City,Cherki,MID,a,,,603,7,5,2,3.93
+Man City,Doku,MID,a,100.0,,746,8,1,4,3.5
 Man City,Rodrigo,MID,u,0.0,Has joined Barcelona permanently,0,0,0,0,0.0
 Man City,Reijnders,MID,u,0.0,Has joined Al Qadsiah permanently,0,0,0,0,0.0
 Man City,Kovačić,MID,d,75.0,Unspecified injury - 75% chance of playing,173,2,0,1,0.5
@@ -496,10 +498,10 @@ Man City,Echeverri,MID,u,0.0,Has joined Benfica on loan for the rest of the seas
 Man City,Phillips,MID,u,0.0,Has joined Sheffield United on loan for the rest of the season,0,0,0,0,0.0
 Man City,Mukasa,MID,u,0.0,has joined West Ham on loan for the rest of the seaon.,0,0,0,0,0.0
 Man City,Monga,MID,u,0.0,Has joined Swansea City on loan for the rest of the season,0,0,0,0,0.0
-Man City,Haaland,FWD,a,100.0,,1249,14,12,0,10.83
-Man City,Anderson,MID,a,100.0,,1130,13,1,1,2.5
+Man City,Haaland,FWD,a,100.0,,1339,15,13,0,12.83
+Man City,Anderson,MID,a,100.0,,1220,14,1,2,3.15
 Man City,Rulli,GK,a,,,0,0,0,0,0.0
-Man City,Bouaddi,MID,a,,,475,5,0,1,0.52
+Man City,Bouaddi,MID,a,,,556,6,0,1,0.67
 Man City,McAidoo,MID,a,,,32,0,0,0,0.17
 Man City,Braithwaite,DEF,a,,,1,0,0,0,0.0
 Man City,Allan,MID,a,,,41,0,0,0,0.06
@@ -538,40 +540,41 @@ Man United,Fletcher,MID,a,,,0,0,0,0,0.0
 Man United,Šeško,FWD,i,0.0,Shin injury - Unknown return date,76,0,1,0,0.4
 Man United,Zirkzee,FWD,a,,,300,2,1,0,1.69
 Man United,Obi,FWD,u,0.0,Has joined Willem II on loan for the rest of the season,0,0,0,0,0.0
-Newcastle,N.Gonzalez,MID,a,100.0,,592,8,0,1,0.69
+Newcastle,N.Gonzalez,MID,a,100.0,,682,9,0,1,0.89
 Newcastle,Pope,GK,a,,,0,0,0,0,0.0
 Newcastle,Gillespie,GK,a,,,0,0,0,0,0.0
 Newcastle,Jaouen,GK,i,0.0,Hamstring injury - Unknown return date,0,0,0,0,0.0
-Newcastle,Thiaw,DEF,a,,,1075,12,1,1,1.59
+Newcastle,Thiaw,DEF,a,,,1165,13,1,1,1.7
 Newcastle,Schär,DEF,a,100.0,,210,2,0,0,0.16
-Newcastle,Botman,DEF,a,,,631,7,1,0,0.43
-Newcastle,Burn,DEF,a,100.0,,632,7,0,0,0.68
-Newcastle,Hall,DEF,a,100.0,,1259,14,1,1,2.06
+Newcastle,Botman,DEF,a,,,633,7,1,0,0.43
+Newcastle,Burn,DEF,a,100.0,,719,8,0,0,0.73
+Newcastle,Hall,DEF,a,100.0,,1349,15,1,1,2.24
 Newcastle,Livramento,DEF,i,0.0,Hamstring injury - Unknown return date,183,2,0,1,0.03
 Newcastle,A.Murphy,DEF,u,0.0,Has joined FC Kaiserslautern on loan for the rest of the season,0,0,0,0,0.0
-Newcastle,Barnes,MID,a,,,1246,14,6,3,6.24
-Newcastle,Elanga,MID,a,100.0,,629,7,2,1,2.07
-Newcastle,J.Ramsey,MID,a,100.0,,368,3,1,0,0.73
-Newcastle,J.Murphy,MID,a,,,531,6,1,1,1.51
-Newcastle,Joelinton,MID,a,100.0,,305,3,0,0,0.29
-Newcastle,L.Miley,MID,a,100.0,,933,11,0,0,0.87
-Newcastle,Willock,MID,a,,,844,11,2,2,3.06
-Newcastle,Touré,MID,a,100.0,,118,0,1,0,0.65
-Newcastle,Steur,MID,d,75.0,Illness - 75% chance of playing,372,4,0,0,0.18
+Newcastle,Barnes,MID,a,,,1321,15,6,3,6.43
+Newcastle,Elanga,MID,d,75.0,Illness - 75% chance of playing,629,7,2,1,2.07
+Newcastle,J.Ramsey,MID,a,100.0,,455,4,1,0,0.74
+Newcastle,J.Murphy,MID,a,,,621,7,1,3,1.84
+Newcastle,Joelinton,MID,a,100.0,,365,4,0,1,0.4
+Newcastle,L.Miley,MID,a,100.0,,1023,12,0,0,0.88
+Newcastle,Willock,MID,d,75.0,Illness - 75% chance of playing,844,11,2,2,3.06
+Newcastle,Touré,MID,a,100.0,,132,0,1,0,0.65
+Newcastle,Steur,MID,a,100.0,,372,4,0,0,0.18
 Newcastle,Woltemade,FWD,u,0.0,Has joined Juventus on loan for the rest of the season,19,0,0,1,0.03
-Newcastle,Wissa,FWD,a,,,761,8,1,1,3.67
-Newcastle,Osula,FWD,a,100.0,,651,8,1,2,1.19
+Newcastle,Wissa,FWD,a,,,763,8,1,1,3.67
+Newcastle,Osula,FWD,a,100.0,,665,8,1,2,1.27
 Newcastle,Neave,FWD,u,0.0,Has joined Wolves on loan for the rest of the season,0,0,0,0,0.0
-Newcastle,Bamba,MID,a,,,34,0,0,0,0.0
-Newcastle,Horníček,GK,a,,,1260,14,0,0,0.03
-Newcastle,Dedić,DEF,s,0.0,Suspended until 19 Dec,794,9,0,2,0.58
+Newcastle,Bamba,MID,a,,,63,0,0,0,0.04
+Newcastle,Horníček,GK,a,,,1350,15,0,0,0.03
+Newcastle,Dedić,DEF,a,100.0,,794,9,0,2,0.58
 Newcastle,Shahar,DEF,u,0.0,has joined Arouca on loan for the rest of the seaon.,0,0,0,0,0.0
-Newcastle,Fernandez-Pardo,FWD,a,100.0,,328,4,0,0,0.88
+Newcastle,Fernandez-Pardo,FWD,a,100.0,,404,5,2,0,1.69
 Newcastle,Miley,MID,a,,,0,0,0,0,0.0
 Newcastle,Pivas,DEF,a,,,0,0,0,0,0.0
 Newcastle,Salia,FWD,a,,,0,0,0,0,0.0
 Newcastle,Mills,MID,a,,,0,0,0,0,0.0
 Newcastle,Thompson,MID,a,,,0,0,0,0,0.0
+Newcastle,Bernardinho Cá,FWD,a,,,0,0,0,0,0.0
 Nott'm Forest,Delap,FWD,a,100.0,,910,11,3,1,3.95
 Nott'm Forest,Muñoz,DEF,a,,,987,11,0,2,2.11
 Nott'm Forest,Sels,GK,a,,,1260,14,0,0,0.07
