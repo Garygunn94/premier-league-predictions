@@ -6,6 +6,7 @@ Chelsea,Caicedo,MID,d,75.0,Back injury - 75% chance of playing,806,10,1,1,0.85
 Crystal Palace,Mitchell,DEF,d,75.0,Knee injury - 75% chance of playing,1098,13,2,0,1.87
 Fulham,Bobb,MID,i,0.0,Groin injury - Expected back 16 Jan,805,11,1,1,3.89
 Fulham,King,MID,i,0.0,Ankle injury - Expected back 16 Jan,1063,13,2,2,3.77
+Hull,McBurnie,FWD,d,75.0,Thigh injury - 75% chance of playing,1204,14,7,4,5.57
 Hull,Stroud,MID,i,0.0,Calf injury - Unknown return date,700,10,0,1,0.5
 Ipswich,Palacios,MID,i,0.0,Hamstring injury - Unknown return date,868,10,0,0,0.46
 Leeds,Okafor,MID,i,0.0,Thigh injury - Expected back 1 Jan,735,10,4,0,2.11
@@ -18,3 +19,5 @@ Nott'm Forest,Murillo,DEF,s,0.0,Suspended until 27 Dec,1349,15,0,1,2.15
 Sunderland,E.Le Fée,MID,i,0.0,Knee injury - Unknown return date,1021,12,3,1,5.94
 Sunderland,Xhaka,MID,i,0.0,Calf injury - Unknown return date,813,10,0,1,1.97
 Sunderland,Sadiki,MID,d,75.0,Calf injury - 75% chance of playing,1195,14,0,0,1.12
+Tottenham,Tonali,MID,d,75.0,Unspecified injury - 75% chance of playing,1147,13,0,1,2.92
+Tottenham,Van Hecke,DEF,d,75.0,Illness - 75% chance of playing,1215,14,2,0,2.71
