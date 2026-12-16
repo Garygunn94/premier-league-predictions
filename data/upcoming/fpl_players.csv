@@ -335,20 +335,20 @@ Hull,Hughes,DEF,a,100.0,,0,0,0,0,0.0
 Hull,Ajayi,DEF,a,100.0,,1301,15,1,0,1.15
 Hull,Coyle,DEF,a,100.0,,982,13,0,0,0.47
 Hull,Drameh,DEF,u,0.0,Has joined Genoa permanently,65,0,0,0,0.05
-Hull,Giles,DEF,a,100.0,,934,10,0,2,0.8
+Hull,Giles,DEF,a,100.0,,934,10,0,2,0.85
 Hull,Jacob,DEF,u,0.0,Has joined Newport County on loan until January,0,0,0,0,0.0
 Hull,McCarthy,DEF,a,,,0,0,0,0,0.0
 Hull,McNair,DEF,a,100.0,,27,0,0,0,0.0
-Hull,Belloumi,MID,a,100.0,,981,11,4,4,4.65
+Hull,Belloumi,MID,a,100.0,,981,11,4,4,4.64
 Hull,Millar,MID,u,0.0,Has joined Birmingham on loan for the rest of the season,50,0,1,0,0.58
 Hull,Dowell,MID,a,,,0,0,0,0,0.0
-Hull,Crooks,MID,a,100.0,,695,9,0,1,0.47
-Hull,Slater,MID,a,,,1300,15,1,2,1.88
+Hull,Crooks,MID,a,100.0,,695,9,0,1,0.48
+Hull,Slater,MID,a,,,1300,15,1,2,1.91
 Hull,Matazo,MID,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Hull,Ömür,MID,a,,,0,0,0,0,0.0
 Hull,Kamara,MID,u,0.0,Has joined Portsmouth permanently,0,0,0,0,0.0
 Hull,Zambrano,MID,a,100.0,,0,0,0,0,0.0
-Hull,McBurnie,FWD,d,75.0,Thigh injury - 75% chance of playing,1204,14,7,4,5.57
+Hull,McBurnie,FWD,d,75.0,Thigh injury - 75% chance of playing,1204,14,7,4,5.63
 Hull,Akintola,MID,u,0.0,Has joined Omonoia FC permanently,0,0,0,0,0.0
 Hull,Gyabi,MID,d,75.0,Thigh injury - 75% chance of playing,0,0,0,0,0.0
 Hull,Destan,FWD,u,0.0,Has joined Konyaspor permanently,0,0,0,0,0.0
@@ -363,7 +363,7 @@ Hull,Herrington,DEF,a,,,455,4,0,0,0.08
 Hull,Mendy,DEF,a,100.0,,969,12,1,1,0.71
 Hull,Gourna-Douath,MID,a,100.0,,522,5,1,1,0.51
 Hull,Cho,MID,a,100.0,,314,3,1,0,2.03
-Hull,Ansah,FWD,a,100.0,,59,0,0,0,0.08
+Hull,Ansah,FWD,a,100.0,,59,0,0,0,0.05
 Hull,Vaz,FWD,a,100.0,,50,0,0,0,0.01
 Hull,Norton-Cuffy,DEF,a,100.0,,369,3,0,0,0.13
 Hull,Thomas,MID,a,,,620,7,1,1,1.68
@@ -448,7 +448,7 @@ Liverpool,Gomez,DEF,a,100.0,,105,1,0,0,0.11
 Liverpool,Bradley,DEF,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Liverpool,Lucky,DEF,a,,,0,0,0,0,0.0
 Liverpool,Jacquet,DEF,a,100.0,,1312,15,0,0,1.41
-Liverpool,Leoni,DEF,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
+Liverpool,Leoni,DEF,i,0.0,Knee injury - Expected back 30 Dec,0,0,0,0,0.0
 Liverpool,Tsimikas,DEF,a,,,137,2,0,0,0.18
 Liverpool,Ramsay,DEF,u,0.0,Has joined St Mirren on loan for the rest of the season,0,0,0,0,0.0
 Liverpool,Wirtz,MID,a,100.0,,1231,15,3,7,7.01
@@ -459,7 +459,7 @@ Liverpool,Chiesa,MID,a,100.0,,2,0,0,0,0.0
 Liverpool,Gravenberch,MID,i,0.0,Foot injury - Unknown return date,341,4,0,1,0.34
 Liverpool,Mac Allister,MID,a,100.0,,1007,11,1,1,2.72
 Liverpool,C.Jones,MID,u,0.0,Has joined Internazionale permanently,0,0,0,0,0.0
-Liverpool,Endo,MID,a,100.0,,0,0,0,0,0.0
+Liverpool,Endo,MID,i,0.0,Muscular injury - Expected back 30 Jan,0,0,0,0,0.0
 Liverpool,Nyoni,MID,a,,,450,3,0,0,0.72
 Liverpool,Bajcetic,MID,u,0.0,Has joined Celta Vigo permanently,0,0,0,0,0.0
 Liverpool,Munoz,MID,a,100.0,,718,8,3,2,2.65
@@ -608,7 +608,7 @@ Nott'm Forest,Diomande,DEF,a,,,613,7,0,0,0.48
 Nott'm Forest,Benda,GK,a,,,0,0,0,0,0.0
 Nott'm Forest,McDonnell,MID,a,,,0,0,0,0,0.0
 Tottenham,Van Hecke,DEF,d,75.0,Illness - 75% chance of playing,1215,14,2,0,2.71
-Tottenham,Tosin,DEF,d,75.0,Unspecified injury - 75% chance of playing,120,2,0,0,0.16
+Tottenham,Tosin,DEF,d,75.0,Calf injury - 75% chance of playing,120,2,0,0,0.13
 Tottenham,Marmoush,FWD,a,100.0,,843,10,1,1,1.61
 Tottenham,Sávio,MID,i,0.0,Hamstring injury - Unknown return date,355,4,0,0,1.54
 Tottenham,Tonali,MID,d,75.0,Unspecified injury - 75% chance of playing,1147,13,0,1,2.92
@@ -617,7 +617,7 @@ Tottenham,Austin,GK,a,,,0,0,0,0,0.0
 Tottenham,Kinsky,GK,a,,,1350,15,0,0,0.0
 Tottenham,Dubravka,GK,a,,,0,0,0,0,0.0
 Tottenham,Senesi,DEF,a,,,358,3,0,0,0.18
-Tottenham,Pedro Porro,DEF,a,100.0,,647,8,0,1,2.41
+Tottenham,Pedro Porro,DEF,a,100.0,,647,8,0,1,2.34
 Tottenham,Romero,DEF,u,0.0,Has joined Atletico Madrid permanently,0,0,0,0,0.0
 Tottenham,Robertson,DEF,a,100.0,,942,11,0,4,2.7
 Tottenham,Van de Ven,DEF,a,100.0,,1096,12,0,0,1.08
@@ -631,8 +631,8 @@ Tottenham,Souza,DEF,u,0.0,Has joined FC Porto on loan for the rest of the season
 Tottenham,Kudus,MID,a,100.0,,922,9,1,3,3.01
 Tottenham,Xavi,MID,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Tottenham,Tel,MID,a,100.0,,495,6,1,0,1.29
-Tottenham,Maddison,MID,a,100.0,,475,6,3,0,2.76
-Tottenham,Bentancur,MID,a,100.0,,676,7,0,0,0.82
+Tottenham,Maddison,MID,a,100.0,,475,6,3,0,2.75
+Tottenham,Bentancur,MID,a,100.0,,676,7,0,0,0.85
 Tottenham,Odobert,MID,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Tottenham,P.M.Sarr,MID,u,0.0,Has joined Juventus on loan for the rest of the season,0,0,0,0,0.0
 Tottenham,Gallagher,MID,a,,,470,5,1,0,1.76
@@ -642,17 +642,17 @@ Tottenham,Gray,MID,a,,,973,11,1,0,1.41
 Tottenham,Moore,MID,u,0.0,Has joined FC Köln on loan for the rest of the season,89,1,0,0,0.42
 Tottenham,Olusesi,MID,a,,,0,0,0,0,0.0
 Tottenham,Fernandes,MID,a,,,694,8,0,1,1.42
-Tottenham,Solanke,FWD,a,,,820,9,2,1,4.12
+Tottenham,Solanke,FWD,a,,,820,9,2,1,4.11
 Tottenham,Richarlison,FWD,u,0.0,not included in squad.,67,1,0,0,0.0
 Tottenham,Scarlett,FWD,u,0.0,Has joined Leyton Orient permanently,0,0,0,0,0.0
 Tottenham,Mudryk,MID,i,0.0,Ankle injury - Unknown return date,16,0,0,0,0.0
-Tottenham,Williams-Barnett,MID,a,,,340,4,1,1,1.82
+Tottenham,Williams-Barnett,MID,a,,,340,4,1,1,1.85
 Tottenham,Gunter,GK,a,,,0,0,0,0,0.0
 Sunderland,Danso,DEF,a,100.0,,646,8,0,0,0.54
 Sunderland,Roefs,GK,a,,,1350,15,0,0,0.06
 Sunderland,Patterson,GK,u,0.0,Has joined Wrexham permanently,0,0,0,0,0.0
 Sunderland,Ellborg,GK,a,,,0,0,0,0,0.0
-Sunderland,Ballard,DEF,i,0.0,Hamstring injury - Unknown return date,450,5,0,0,0.47
+Sunderland,Ballard,DEF,i,0.0,Hamstring injury - Expected back 2 Jan,450,5,0,0,0.47
 Sunderland,Mukiele,DEF,a,100.0,,1130,13,0,1,1.96
 Sunderland,Hume,DEF,a,,,1090,12,1,2,2.61
 Sunderland,Alderete,DEF,d,75.0,Illness - 75% chance of playing,209,2,0,0,0.04
@@ -667,7 +667,7 @@ Sunderland,Diarra,MID,a,100.0,,83,0,0,1,0.24
 Sunderland,Xhaka,MID,i,0.0,Calf injury - Unknown return date,813,10,0,1,1.97
 Sunderland,Sadiki,MID,d,75.0,Calf injury - 75% chance of playing,1195,14,0,0,1.12
 Sunderland,Adingra,MID,u,0.0,Has joined Ajax on loan for the rest of the season,0,0,0,0,0.0
-Sunderland,Mundle,MID,i,0.0,Knee injury - Unknown return date,1,0,0,0,0.17
+Sunderland,Mundle,MID,i,0.0,Knee injury - Expected back 2 Jan,1,0,0,0,0.17
 Sunderland,Rigg,MID,a,,,520,6,0,0,0.66
 Sunderland,Talbi,MID,d,75.0,Hamstring injury - 75% chance of playing,501,6,0,0,1.03
 Sunderland,Jocelin.T,MID,a,,,25,0,0,0,0.03
@@ -679,6 +679,6 @@ Sunderland,Ahoka,MID,a,,,561,5,0,0,0.82
 Sunderland,Fofana,MID,a,,,195,0,0,0,0.45
 Sunderland,J.Angulo,FWD,a,,,9,0,0,0,0.0
 Sunderland,Tutierov,MID,a,,,92,1,0,0,0.02
-Sunderland,Browne,MID,a,,,0,0,0,0,0.0
+Sunderland,Browne,MID,i,0.0,Ankle injury - Unknown return date,0,0,0,0,0.0
 Sunderland,Proctor,MID,a,,,0,0,0,0,0.0
 Sunderland,Jones,DEF,a,,,0,0,0,0,0.0
