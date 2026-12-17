@@ -242,7 +242,7 @@ Crystal Palace,Canvot,DEF,a,,,1007,11,0,0,0.22
 Crystal Palace,Mitchell,DEF,d,75.0,Knee injury - 75% chance of playing,1098,13,2,0,1.87
 Crystal Palace,Sosa,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season,0,0,0,0,0.0
 Crystal Palace,Chadi Riad,DEF,i,0.0,Knee injury - Unknown return date,72,1,0,0,0.01
-Crystal Palace,Mingueza,DEF,d,75.0,Unspecified injury - 75% chance of playing,392,5,0,0,0.21
+Crystal Palace,Mingueza,DEF,a,100.0,,392,5,0,0,0.21
 Crystal Palace,Sarr,MID,i,0.0,Groin injury - Expected back 13 Dec,15,0,0,0,0.01
 Crystal Palace,Wharton,MID,a,100.0,,1330,15,1,1,2.12
 Crystal Palace,Yeremy,MID,a,100.0,,991,13,3,4,4.29
@@ -305,7 +305,7 @@ Fulham,Tete,DEF,a,100.0,,511,5,1,0,0.72
 Fulham,Bassey,DEF,a,100.0,,1260,14,0,1,0.64
 Fulham,Castagne,DEF,a,,,836,10,0,2,1.78
 Fulham,Iwobi,MID,a,,,1134,14,1,1,4.91
-Fulham,Smith Rowe,MID,i,0.0,Hip injury - Unknown return date,41,0,0,0,0.08
+Fulham,Smith Rowe,MID,i,0.0,Hip injury - Expected back 26 Dec,41,0,0,0,0.08
 Fulham,Kevin,MID,a,,,227,1,0,0,0.75
 Fulham,Bobb,MID,i,0.0,Groin injury - Expected back 16 Jan,805,11,1,1,3.89
 Fulham,Berge,MID,a,,,1186,13,0,1,2.02
@@ -668,12 +668,12 @@ Sunderland,Xhaka,MID,i,0.0,Calf injury - Unknown return date,813,10,0,1,1.97
 Sunderland,Sadiki,MID,d,75.0,Calf injury - 75% chance of playing,1195,14,0,0,1.12
 Sunderland,Adingra,MID,u,0.0,Has joined Ajax on loan for the rest of the season,0,0,0,0,0.0
 Sunderland,Mundle,MID,i,0.0,Knee injury - Expected back 2 Jan,1,0,0,0,0.17
-Sunderland,Rigg,MID,a,,,520,6,0,0,0.66
-Sunderland,Talbi,MID,d,75.0,Hamstring injury - 75% chance of playing,501,6,0,0,1.03
+Sunderland,Rigg,MID,d,75.0,Unspecified injury - 75% chance of playing,520,6,0,0,0.66
+Sunderland,Talbi,MID,i,0.0,Hamstring injury - Expected back 16 Jan,501,6,0,0,1.03
 Sunderland,Jocelin.T,MID,a,,,25,0,0,0,0.03
 Sunderland,N.Angulo,MID,a,,,667,9,1,1,1.14
 Sunderland,Brobbey,FWD,a,100.0,,664,8,3,1,4.35
-Sunderland,Isidor,FWD,d,75.0,Hamstring injury - 75% chance of playing,629,6,3,2,3.95
+Sunderland,Isidor,FWD,d,50.0,Hamstring injury - 50% chance of playing,629,6,3,2,3.95
 Sunderland,Methalie,DEF,a,100.0,,108,1,0,0,0.04
 Sunderland,Ahoka,MID,a,,,561,5,0,0,0.82
 Sunderland,Fofana,MID,a,,,195,0,0,0,0.45
