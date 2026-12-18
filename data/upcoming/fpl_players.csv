@@ -180,14 +180,14 @@ Chelsea,Palmer,MID,a,100.0,,1320,15,4,5,5.3
 Chelsea,Neto,MID,a,,,1116,13,3,6,4.62
 Chelsea,Estêvão,MID,a,,,290,2,2,0,1.51
 Chelsea,Gittens,MID,a,100.0,,0,0,0,0,0.0
-Chelsea,Caicedo,MID,d,75.0,Back injury - 75% chance of playing,806,10,1,1,0.85
+Chelsea,Caicedo,MID,a,100.0,,806,10,1,1,0.85
 Chelsea,Lavia,MID,a,,,892,11,1,1,1.22
 Chelsea,D.Essugo,MID,u,0.0,Has joined RC Strasbourg on loan for the rest of the season,0,0,0,0,0.0
 Chelsea,Quenda,MID,a,100.0,,133,1,0,0,0.16
-Chelsea,João Pedro,FWD,i,0.0,Thigh injury - Unknown return date,521,6,5,3,3.36
+Chelsea,João Pedro,FWD,d,75.0,Thigh injury - 75% chance of playing,521,6,5,3,3.36
 Chelsea,Marc Guiu,FWD,u,0.0,Has joined RB Leipzig permanently,0,0,0,0,0.0
 Chelsea,Mheuka,FWD,a,,,0,0,0,0,0.0
-Chelsea,Emegha,FWD,d,50.0,Hamstring injury - 50% chance of playing,255,3,4,0,3.14
+Chelsea,Emegha,FWD,i,0.0,Hamstring injury - Unknown return date,255,3,4,0,3.14
 Chelsea,Lacroix,DEF,a,100.0,,634,7,0,1,0.62
 Chelsea,Penders,GK,a,,,285,3,0,0,0.0
 Chelsea,Anselmino,DEF,i,0.0,Thigh injury - Unknown return date,0,0,0,0,0.0
@@ -305,7 +305,7 @@ Fulham,Tete,DEF,a,100.0,,511,5,1,0,0.72
 Fulham,Bassey,DEF,a,100.0,,1260,14,0,1,0.64
 Fulham,Castagne,DEF,a,,,836,10,0,2,1.78
 Fulham,Iwobi,MID,a,,,1134,14,1,1,4.91
-Fulham,Smith Rowe,MID,i,0.0,Hip injury - Expected back 26 Dec,41,0,0,0,0.08
+Fulham,Smith Rowe,MID,d,75.0,Hip injury - 75% chance of playing,41,0,0,0,0.08
 Fulham,Kevin,MID,a,,,227,1,0,0,0.75
 Fulham,Bobb,MID,i,0.0,Groin injury - Expected back 16 Jan,805,11,1,1,3.89
 Fulham,Berge,MID,a,,,1186,13,0,1,2.02
@@ -320,7 +320,7 @@ Fulham,Palacios,MID,a,,,433,5,1,1,1.48
 Fulham,Charles,MID,a,,,1147,13,0,1,2.44
 Fulham,De Fougerolles,DEF,u,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.,0,0,0,0,0.0
 Fulham,Zepa,MID,a,,,13,0,0,0,0.24
-Fulham,Larsson,MID,i,0.0,Muscular injury - Expected back 26 Dec,203,2,1,0,1.05
+Fulham,Larsson,MID,d,75.0,Muscular injury - 75% chance of playing,203,2,1,0,1.05
 Fulham,Ángel,MID,a,,,32,0,0,0,0.03
 Fulham,Affengruber,DEF,a,100.0,,1080,12,0,0,0.91
 Fulham,Kaiser,GK,a,,,0,0,0,0,0.0
@@ -335,7 +335,7 @@ Hull,Hughes,DEF,a,100.0,,0,0,0,0,0.0
 Hull,Ajayi,DEF,a,100.0,,1301,15,1,0,1.15
 Hull,Coyle,DEF,a,100.0,,982,13,0,0,0.47
 Hull,Drameh,DEF,u,0.0,Has joined Genoa permanently,65,0,0,0,0.05
-Hull,Giles,DEF,a,100.0,,934,10,0,2,0.85
+Hull,Giles,DEF,i,0.0,Calf injury - Expected back 26 Dec,934,10,0,2,0.85
 Hull,Jacob,DEF,u,0.0,Has joined Newport County on loan until January,0,0,0,0,0.0
 Hull,McCarthy,DEF,a,,,0,0,0,0,0.0
 Hull,McNair,DEF,a,100.0,,27,0,0,0,0.0
@@ -348,7 +348,7 @@ Hull,Matazo,MID,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Hull,Ömür,MID,a,,,0,0,0,0,0.0
 Hull,Kamara,MID,u,0.0,Has joined Portsmouth permanently,0,0,0,0,0.0
 Hull,Zambrano,MID,a,100.0,,0,0,0,0,0.0
-Hull,McBurnie,FWD,d,75.0,Thigh injury - 75% chance of playing,1204,14,7,4,5.63
+Hull,McBurnie,FWD,i,0.0,Thigh injury - Unknown return date,1204,14,7,4,5.63
 Hull,Akintola,MID,u,0.0,Has joined Omonoia FC permanently,0,0,0,0,0.0
 Hull,Gyabi,MID,d,75.0,Thigh injury - 75% chance of playing,0,0,0,0,0.0
 Hull,Destan,FWD,u,0.0,Has joined Konyaspor permanently,0,0,0,0,0.0
@@ -409,8 +409,8 @@ Leeds,Perri,GK,u,0.0,Has joined Torino on loan for the rest of the season,0,0,0,
 Leeds,Bijol,DEF,a,,,259,3,0,0,0.13
 Leeds,Rodon,DEF,a,100.0,,218,3,0,0,0.16
 Leeds,Bogle,DEF,a,100.0,,1165,14,2,1,3.7
-Leeds,Gudmundsson,DEF,a,100.0,,983,12,0,2,0.96
-Leeds,Justin,DEF,a,,,1271,15,1,0,2.23
+Leeds,Gudmundsson,DEF,d,75.0,Knock - 75% chance of playing,983,12,0,2,0.96
+Leeds,Justin,DEF,d,75.0,Knock - 75% chance of playing,1271,15,1,0,2.23
 Leeds,Bornauw,DEF,u,0.0,Has joined Hamburg SV on loan for the rest of the season,0,0,0,0,0.0
 Leeds,Muharemović,DEF,a,,,1350,15,0,2,1.49
 Leeds,Stach,MID,a,100.0,,771,7,1,0,2.25
@@ -423,7 +423,7 @@ Leeds,Harrison,MID,u,0.0,Has joined New England Revolution permanently,0,0,0,0,0
 Leeds,James,MID,a,100.0,,161,1,0,0,0.46
 Leeds,Gruev,MID,a,100.0,,11,0,0,0,0.0
 Leeds,Tanaka,MID,a,,,986,13,0,2,2.27
-Leeds,Calvert-Lewin,FWD,a,100.0,,1299,15,7,2,8.31
+Leeds,Calvert-Lewin,FWD,d,75.0,Knock - 75% chance of playing,1299,15,7,2,8.31
 Leeds,Nmecha,FWD,a,100.0,,256,1,0,2,1.14
 Leeds,Piroe,FWD,u,0.0,Has joined West Ham United on loan for the rest of the season,0,0,0,0,0.0
 Leeds,Mateo Joseph,FWD,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
@@ -517,7 +517,7 @@ Man United,Dorgu,MID,a,100.0,,421,5,1,2,2.29
 Man United,De Ligt,DEF,d,75.0,Unspecified injury - 75% chance of playing,256,2,0,0,0.27
 Man United,Dalot,DEF,a,,,1083,12,0,1,1.52
 Man United,Maguire,DEF,a,100.0,,1179,13,0,1,2.0
-Man United,Martinez,DEF,d,25.0,Unspecified injury - 25% chance of playing,791,10,0,0,1.17
+Man United,Martinez,DEF,d,50.0,Unspecified injury - 50% chance of playing,791,10,0,0,1.17
 Man United,Yoro,DEF,i,0.0,Hamstring injury - Unknown return date,630,9,0,0,0.57
 Man United,Heaven,DEF,a,100.0,,340,3,0,0,0.17
 Man United,Mazraoui,DEF,a,100.0,,271,2,0,1,0.37
@@ -662,7 +662,7 @@ Sunderland,Hjelde,DEF,u,0.0,Has joined KV Mechelen on loan for the rest of the s
 Sunderland,O'Nien,DEF,a,,,817,9,1,1,1.62
 Sunderland,Masuaku,DEF,u,0.0,Has joined Konyaspor permanently,0,0,0,0,0.0
 Sunderland,Meunier,DEF,a,100.0,,635,9,0,1,1.15
-Sunderland,E.Le Fée,MID,i,0.0,Knee injury - Unknown return date,1021,12,3,1,5.94
+Sunderland,E.Le Fée,MID,d,50.0,Knee injury - 50% chance of playing,1021,12,3,1,5.94
 Sunderland,Diarra,MID,a,100.0,,83,0,0,1,0.24
 Sunderland,Xhaka,MID,i,0.0,Calf injury - Unknown return date,813,10,0,1,1.97
 Sunderland,Sadiki,MID,d,75.0,Calf injury - 75% chance of playing,1195,14,0,0,1.12
@@ -673,7 +673,7 @@ Sunderland,Talbi,MID,i,0.0,Hamstring injury - Expected back 16 Jan,501,6,0,0,1.0
 Sunderland,Jocelin.T,MID,a,,,25,0,0,0,0.03
 Sunderland,N.Angulo,MID,a,,,667,9,1,1,1.14
 Sunderland,Brobbey,FWD,a,100.0,,664,8,3,1,4.35
-Sunderland,Isidor,FWD,d,50.0,Hamstring injury - 50% chance of playing,629,6,3,2,3.95
+Sunderland,Isidor,FWD,d,75.0,Hamstring injury - 75% chance of playing,629,6,3,2,3.95
 Sunderland,Methalie,DEF,a,100.0,,108,1,0,0,0.04
 Sunderland,Ahoka,MID,a,,,561,5,0,0,0.82
 Sunderland,Fofana,MID,a,,,195,0,0,0,0.45
