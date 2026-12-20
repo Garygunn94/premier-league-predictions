@@ -149,11 +149,11 @@ gameweek,kickoff,home_team,away_team,finished
 15,2026-12-13T16:30:00Z,Coventry,Aston Villa,True
 15,2026-12-13T19:00:00Z,Crystal Palace,Man United,True
 15,2026-12-14T20:00:00Z,Hull,Tottenham,True
-16,2026-12-19T12:30:00Z,Brentford,Newcastle,False
-16,2026-12-19T15:00:00Z,Bournemouth,Coventry,False
-16,2026-12-19T15:00:00Z,Leeds,Fulham,False
-16,2026-12-19T15:00:00Z,Man City,Hull,False
-16,2026-12-19T17:30:00Z,Liverpool,Tottenham,False
+16,2026-12-19T12:30:00Z,Brentford,Newcastle,True
+16,2026-12-19T15:00:00Z,Bournemouth,Coventry,True
+16,2026-12-19T15:00:00Z,Leeds,Fulham,True
+16,2026-12-19T15:00:00Z,Man City,Hull,True
+16,2026-12-19T17:30:00Z,Liverpool,Tottenham,True
 16,2026-12-20T14:00:00Z,Brighton,Ipswich,False
 16,2026-12-20T14:00:00Z,Nott'm Forest,Everton,False
 16,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,False
