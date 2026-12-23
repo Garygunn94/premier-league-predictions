@@ -229,46 +229,46 @@ gameweek,kickoff,home_team,away_team,finished
 23,2027-01-31T14:00:00Z,Tottenham,Sunderland,False
 23,2027-01-31T16:30:00Z,Man City,Arsenal,False
 23,2027-02-01T20:00:00Z,Brentford,Man United,False
-24,2027-02-06T15:00:00Z,Arsenal,Liverpool,False
+24,2027-02-05T20:00:00Z,Leeds,Bournemouth,False
+24,2027-02-06T12:30:00Z,Ipswich,Tottenham,False
 24,2027-02-06T15:00:00Z,Brighton,Hull,False
 24,2027-02-06T15:00:00Z,Crystal Palace,Coventry,False
-24,2027-02-06T15:00:00Z,Everton,Newcastle,False
-24,2027-02-06T15:00:00Z,Fulham,Man City,False
-24,2027-02-06T15:00:00Z,Ipswich,Tottenham,False
-24,2027-02-06T15:00:00Z,Leeds,Bournemouth,False
-24,2027-02-06T15:00:00Z,Man United,Chelsea,False
 24,2027-02-06T15:00:00Z,Nott'm Forest,Brentford,False
 24,2027-02-06T15:00:00Z,Sunderland,Aston Villa,False
-25,2027-02-10T20:00:00Z,Aston Villa,Bournemouth,False
-25,2027-02-10T20:00:00Z,Coventry,Liverpool,False
-25,2027-02-10T20:00:00Z,Crystal Palace,Brentford,False
-25,2027-02-10T20:00:00Z,Everton,Leeds,False
-25,2027-02-10T20:00:00Z,Fulham,Nott'm Forest,False
-25,2027-02-10T20:00:00Z,Hull,Sunderland,False
-25,2027-02-10T20:00:00Z,Ipswich,Arsenal,False
-25,2027-02-10T20:00:00Z,Man United,Brighton,False
-25,2027-02-10T20:00:00Z,Newcastle,Chelsea,False
-25,2027-02-10T20:00:00Z,Tottenham,Man City,False
-26,2027-02-20T15:00:00Z,Arsenal,Fulham,False
+24,2027-02-06T17:30:00Z,Man United,Chelsea,False
+24,2027-02-07T14:00:00Z,Everton,Newcastle,False
+24,2027-02-07T14:00:00Z,Fulham,Man City,False
+24,2027-02-07T16:30:00Z,Arsenal,Liverpool,False
+25,2027-02-09T19:30:00Z,Aston Villa,Bournemouth,False
+25,2027-02-09T19:30:00Z,Crystal Palace,Brentford,False
+25,2027-02-09T19:30:00Z,Hull,Sunderland,False
+25,2027-02-09T20:15:00Z,Man United,Brighton,False
+25,2027-02-10T19:30:00Z,Coventry,Liverpool,False
+25,2027-02-10T19:30:00Z,Everton,Leeds,False
+25,2027-02-10T19:30:00Z,Fulham,Nott'm Forest,False
+25,2027-02-10T19:30:00Z,Newcastle,Chelsea,False
+25,2027-02-10T20:15:00Z,Tottenham,Man City,False
+25,2027-02-11T20:00:00Z,Ipswich,Arsenal,False
+26,2027-02-20T12:30:00Z,Arsenal,Fulham,False
 26,2027-02-20T15:00:00Z,Bournemouth,Crystal Palace,False
 26,2027-02-20T15:00:00Z,Brentford,Coventry,False
-26,2027-02-20T15:00:00Z,Brighton,Tottenham,False
 26,2027-02-20T15:00:00Z,Chelsea,Ipswich,False
 26,2027-02-20T15:00:00Z,Leeds,Aston Villa,False
-26,2027-02-20T15:00:00Z,Liverpool,Hull,False
-26,2027-02-20T15:00:00Z,Man City,Newcastle,False
-26,2027-02-20T15:00:00Z,Nott'm Forest,Man United,False
 26,2027-02-20T15:00:00Z,Sunderland,Everton,False
-27,2027-02-27T15:00:00Z,Aston Villa,Chelsea,False
+26,2027-02-20T17:30:00Z,Man City,Newcastle,False
+26,2027-02-21T14:00:00Z,Liverpool,Hull,False
+26,2027-02-21T16:30:00Z,Nott'm Forest,Man United,False
+26,2027-02-22T20:00:00Z,Brighton,Tottenham,False
+27,2027-02-26T20:00:00Z,Fulham,Leeds,False
+27,2027-02-27T12:30:00Z,Hull,Man City,False
 27,2027-02-27T15:00:00Z,Coventry,Bournemouth,False
 27,2027-02-27T15:00:00Z,Crystal Palace,Sunderland,False
 27,2027-02-27T15:00:00Z,Everton,Nott'm Forest,False
-27,2027-02-27T15:00:00Z,Fulham,Leeds,False
-27,2027-02-27T15:00:00Z,Hull,Man City,False
 27,2027-02-27T15:00:00Z,Ipswich,Brighton,False
-27,2027-02-27T15:00:00Z,Man United,Arsenal,False
 27,2027-02-27T15:00:00Z,Newcastle,Brentford,False
-27,2027-02-27T15:00:00Z,Tottenham,Liverpool,False
+27,2027-02-27T17:30:00Z,Tottenham,Liverpool,False
+27,2027-02-28T14:00:00Z,Aston Villa,Chelsea,False
+27,2027-02-28T16:30:00Z,Man United,Arsenal,False
 28,2027-03-03T20:00:00Z,Arsenal,Crystal Palace,False
 28,2027-03-03T20:00:00Z,Bournemouth,Tottenham,False
 28,2027-03-03T20:00:00Z,Brentford,Ipswich,False

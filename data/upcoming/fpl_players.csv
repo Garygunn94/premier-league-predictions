@@ -334,9 +334,9 @@ Hull,Lo-Tutala,GK,u,0.0,Has joined Colchester United on loan for the rest of the
 Hull,Egan,DEF,a,,,1194,14,0,0,0.55
 Hull,Hughes,DEF,a,100.0,,0,0,0,0,0.0
 Hull,Ajayi,DEF,a,100.0,,1391,16,1,0,1.22
-Hull,Coyle,DEF,a,100.0,,1027,14,0,0,0.49
+Hull,Coyle,DEF,i,0.0,Concussion - Expected back 29 Dec,1027,14,0,0,0.49
 Hull,Drameh,DEF,u,0.0,Has joined Genoa permanently,65,0,0,0,0.05
-Hull,Giles,DEF,i,0.0,Calf injury - Expected back 26 Dec,934,10,0,2,0.85
+Hull,Giles,DEF,d,50.0,Calf injury - 50% chance of playing,934,10,0,2,0.85
 Hull,Jacob,DEF,u,0.0,Has joined Newport County on loan until January,0,0,0,0,0.0
 Hull,McCarthy,DEF,a,,,0,0,0,0,0.0
 Hull,McNair,DEF,a,100.0,,34,0,0,0,0.06
@@ -610,7 +610,7 @@ Nott'm Forest,Diomande,DEF,a,,,703,8,0,0,0.91
 Nott'm Forest,Benda,GK,a,,,0,0,0,0,0.0
 Nott'm Forest,McDonnell,MID,a,,,0,0,0,0,0.0
 Tottenham,Van Hecke,DEF,a,100.0,,1305,15,2,0,2.95
-Tottenham,Tosin,DEF,i,0.0,Calf injury - Unknown return date,120,2,0,0,0.13
+Tottenham,Tosin,DEF,i,0.0,Calf injury - Expected back 6 Jan,120,2,0,0,0.13
 Tottenham,Marmoush,FWD,a,100.0,,862,10,1,1,1.73
 Tottenham,Sávio,MID,i,0.0,Hamstring injury - Unknown return date,355,4,0,0,1.54
 Tottenham,Tonali,MID,a,100.0,,1237,14,0,1,3.41
@@ -648,7 +648,7 @@ Tottenham,Solanke,FWD,a,,,908,10,2,1,4.76
 Tottenham,Richarlison,FWD,u,0.0,not included in squad.,67,1,0,0,0.0
 Tottenham,Scarlett,FWD,u,0.0,Has joined Leyton Orient permanently,0,0,0,0,0.0
 Tottenham,Mudryk,MID,i,0.0,Ankle injury - Unknown return date,16,0,0,0,0.0
-Tottenham,Williams-Barnett,MID,i,0.0,Fatigue - Expected back 26 Dec,340,4,1,1,1.85
+Tottenham,Williams-Barnett,MID,a,100.0,,340,4,1,1,1.85
 Tottenham,Gunter,GK,a,,,0,0,0,0,0.0
 Sunderland,Danso,DEF,a,100.0,,736,9,1,0,0.82
 Sunderland,Roefs,GK,a,,,1440,16,0,0,0.06
