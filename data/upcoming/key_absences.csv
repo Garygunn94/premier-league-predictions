@@ -1,12 +1,11 @@
 team,player,position,status,chance_next_round,news,minutes,starts,goals,assists,expected_goal_involvements
 Aston Villa,Gomes,MID,s,0.0,Suspended until 2 Jan,748,9,2,2,1.15
 Aston Villa,Lindelöf,DEF,i,0.0,Hamstring injury - Expected back 2 Jan,1226,14,0,0,0.85
-Bournemouth,Scott,MID,d,75.0,Head injury - 75% chance of playing,772,9,1,3,2.75
 Brentford,Kelleher,GK,s,0.0,Suspended until 30 Dec,1380,16,0,0,0.05
 Brighton,Dunk,DEF,i,0.0,Hip injury - Unknown return date,839,9,1,0,0.26
 Chelsea,Colwill,DEF,s,0.0,Suspended until 30 Dec,1230,14,2,0,2.06
-Crystal Palace,Mitchell,DEF,d,25.0,Knee injury - 25% chance of playing,1098,13,2,0,1.87
-Crystal Palace,Canvot,DEF,d,75.0,Illness - 75% chance of playing,1007,11,0,0,0.22
+Coventry,Rudoni,MID,d,75.0,Shoulder injury - 75% chance of playing,1215,15,4,3,6.3
+Crystal Palace,Mitchell,DEF,d,50.0,Knee injury - 50% chance of playing,1098,13,2,0,1.87
 Everton,Garner,MID,s,0.0,Suspended until 29 Dec,1312,15,0,1,2.79
 Fulham,Bobb,MID,i,0.0,Groin injury - Expected back 16 Jan,805,11,1,1,3.89
 Fulham,King,MID,i,0.0,Ankle injury - Expected back 16 Jan,1063,13,2,2,3.77
@@ -17,14 +16,16 @@ Hull,Giles,DEF,d,50.0,Calf injury - 50% chance of playing,934,10,0,2,0.85
 Hull,Coyle,DEF,i,0.0,Concussion - Expected back 29 Dec,1027,14,0,0,0.49
 Ipswich,Davis,DEF,d,75.0,Illness - 75% chance of playing,1361,16,3,2,2.84
 Ipswich,Palacios,MID,i,0.0,Hamstring injury - Unknown return date,868,10,0,0,0.46
-Leeds,Okafor,MID,i,0.0,Thigh injury - Expected back 1 Jan,735,10,4,0,2.11
+Leeds,Stach,MID,d,50.0,Knock - 50% chance of playing,799,7,1,0,2.33
+Leeds,Okafor,MID,d,50.0,Thigh injury - 50% chance of playing,735,10,4,0,2.11
 Leeds,Ampadu,MID,s,0.0,Suspended until 29 Dec,1440,16,0,3,1.82
+Leeds,Gudmundsson,DEF,d,50.0,Groin injury - 50% chance of playing,1044,13,0,2,0.97
 Liverpool,Araujo,DEF,s,0.0,Suspended until 30 Dec,1109,13,0,0,1.76
 Liverpool,Virgil,DEF,d,25.0,Knee injury - 25% chance of playing,1260,14,0,0,1.27
 Man United,Martinez,DEF,d,50.0,Unspecified injury - 50% chance of playing,791,10,0,0,1.17
 Newcastle,Wissa,FWD,s,0.0,Suspended until 30 Dec,776,8,1,1,3.7
-Newcastle,Burn,DEF,d,75.0,Ankle injury - 75% chance of playing,777,9,0,0,0.74
+Newcastle,Burn,DEF,d,50.0,Ankle injury - 50% chance of playing,777,9,0,0,0.74
 Newcastle,Dedić,DEF,d,75.0,Hamstring injury - 75% chance of playing,794,9,0,2,0.58
-Nott'm Forest,McAtee,MID,i,0.0,Hamstring injury - Expected back 2 Jan,995,12,0,0,3.22
+Nott'm Forest,McAtee,MID,d,75.0,Hamstring injury - 75% chance of playing,995,12,0,0,3.22
 Sunderland,E.Le Fée,MID,d,50.0,Knee injury - 50% chance of playing,1021,12,3,1,5.94
 Sunderland,Xhaka,MID,i,0.0,Calf injury - Unknown return date,813,10,0,1,1.97

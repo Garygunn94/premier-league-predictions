@@ -10,7 +10,7 @@ Arsenal,Calafiori,DEF,a,100.0,,1032,13,1,3,2.38
 Arsenal,Hincapie,DEF,a,100.0,,340,2,1,0,0.42
 Arsenal,White,DEF,a,100.0,,756,10,0,5,2.08
 Arsenal,Mosquera,DEF,a,100.0,,168,2,0,0,0.01
-Arsenal,Saka,MID,i,0.0,Thigh injury - Expected back 27 Dec,596,7,3,0,4.83
+Arsenal,Saka,MID,i,0.0,Thigh injury - Expected back 30 Dec,596,7,3,0,4.83
 Arsenal,Rice,MID,a,100.0,,1211,14,0,6,3.87
 Arsenal,Eze,MID,a,,,534,5,2,1,2.3
 Arsenal,Ødegaard,MID,a,,,1293,16,5,1,7.46
@@ -73,11 +73,11 @@ Bournemouth,Truffert,DEF,a,,,1433,16,0,1,1.66
 Bournemouth,Diakité,DEF,a,,,57,0,0,0,0.01
 Bournemouth,Milosavljević,DEF,a,100.0,,0,0,0,0,0.0
 Bournemouth,Smith,DEF,a,,,1297,16,0,0,1.26
-Bournemouth,J.Araujo,DEF,i,0.0,Thigh injury - Unknown return date,0,0,0,0,0.0
+Bournemouth,J.Araujo,DEF,a,100.0,,0,0,0,0,0.0
 Bournemouth,Soler,DEF,a,100.0,,6,0,0,0,0.0
 Bournemouth,Rayan,MID,a,,,1285,15,1,0,4.87
 Bournemouth,Tavernier,MID,a,,,1274,15,6,1,7.92
-Bournemouth,Scott,MID,d,75.0,Head injury - 75% chance of playing,772,9,1,3,2.75
+Bournemouth,Scott,MID,a,100.0,,772,9,1,3,2.75
 Bournemouth,Kluivert,MID,a,100.0,,859,11,3,3,4.97
 Bournemouth,Cook,MID,a,,,458,4,0,1,0.47
 Bournemouth,Gannon-Doak,MID,a,100.0,,105,0,0,0,0.42
@@ -96,7 +96,7 @@ Bournemouth,Jebbison,FWD,a,,,31,0,0,0,0.1
 Bournemouth,Di Gregorio,GK,a,,,0,0,0,0,0.0
 Brentford,Kelleher,GK,s,0.0,Suspended until 30 Dec,1380,16,0,0,0.05
 Brentford,Valdimarsson,GK,a,,,57,0,0,0,0.0
-Brentford,Collins,DEF,i,0.0,Knee injury - Expected back 26 Dec,241,3,0,0,0.56
+Brentford,Collins,DEF,i,0.0,Knee injury - Unknown return date,241,3,0,0,0.56
 Brentford,Van den Berg,DEF,a,100.0,,858,10,0,0,0.65
 Brentford,Lewis-Potter,MID,a,,,1217,16,5,1,4.86
 Brentford,Ajer,DEF,a,100.0,,1350,15,2,0,1.96
@@ -116,7 +116,7 @@ Brentford,Yarmoliuk,MID,a,100.0,,572,6,1,2,1.19
 Brentford,Dasilva,MID,a,100.0,,0,0,0,0,0.0
 Brentford,Anthony,MID,a,,,963,11,2,4,4.62
 Brentford,Thiago,FWD,a,100.0,,1084,13,3,4,7.79
-Brentford,Furo,FWD,i,0.0,Foot injury - Expected back 26 Dec,0,0,0,0,0.0
+Brentford,Furo,FWD,d,75.0,Foot injury - 75% chance of playing,0,0,0,0,0.0
 Brentford,Wilson,FWD,i,0.0,Hamstring injury - Unknown return date,199,2,2,0,1.1
 Brentford,M.Sangaré,MID,a,,,993,12,0,2,1.59
 Brentford,Diouf,DEF,a,,,279,1,0,0,0.4
@@ -211,7 +211,7 @@ Coventry,Latibeaudiere,DEF,a,,,1,0,0,0,0.0
 Coventry,Woolfenden,DEF,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Coventry,Brau,DEF,u,0.0,Has joined Academico de Viseu on loan for the rest of the season,0,0,0,0,0.0
 Coventry,Amenda,DEF,a,100.0,,424,5,0,0,0.41
-Coventry,Rudoni,MID,a,100.0,,1215,15,4,3,6.3
+Coventry,Rudoni,MID,d,75.0,Shoulder injury - 75% chance of playing,1215,15,4,3,6.3
 Coventry,Grimes,MID,a,,,958,11,0,0,0.63
 Coventry,Sakamoto,MID,a,,,829,9,3,0,1.79
 Coventry,Mason-Clark,MID,a,100.0,,392,5,0,0,1.01
@@ -238,8 +238,8 @@ Crystal Palace,Disasi,DEF,a,100.0,,859,10,0,1,0.9
 Crystal Palace,Henderson,GK,a,100.0,,990,11,0,0,0.0
 Crystal Palace,Benitez,GK,a,,,450,5,0,0,0.0
 Crystal Palace,Richards,DEF,a,,,1440,16,0,0,0.4
-Crystal Palace,Canvot,DEF,d,75.0,Illness - 75% chance of playing,1007,11,0,0,0.22
-Crystal Palace,Mitchell,DEF,d,25.0,Knee injury - 25% chance of playing,1098,13,2,0,1.87
+Crystal Palace,Canvot,DEF,a,100.0,,1007,11,0,0,0.22
+Crystal Palace,Mitchell,DEF,d,50.0,Knee injury - 50% chance of playing,1098,13,2,0,1.87
 Crystal Palace,Sosa,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season,0,0,0,0,0.0
 Crystal Palace,Chadi Riad,DEF,i,0.0,Knee injury - Unknown return date,72,1,0,0,0.01
 Crystal Palace,Mingueza,DEF,a,100.0,,482,6,0,0,0.22
@@ -256,8 +256,8 @@ Crystal Palace,Doucouré,MID,d,75.0,Unspecified injury - 75% chance of playing,0
 Crystal Palace,J.Rak-Sakyi,MID,u,0.0,has joined  Kasimpasa on loan for the rest of the seaon.,0,0,0,0,0.0
 Crystal Palace,Cardines,DEF,u,0.0,Has joined Bristol City on loan for the rest of the season,0,0,0,0,0.0
 Crystal Palace,Drakes-Thomas,MID,a,,,0,0,0,0,0.0
-Crystal Palace,Strand Larsen,FWD,a,100.0,,712,8,3,2,3.17
-Crystal Palace,Mateta,FWD,d,75.0,Thigh injury - 75% chance of playing,489,7,5,0,4.98
+Crystal Palace,Strand Larsen,FWD,d,75.0,Ankle injury - 75% chance of playing,712,8,3,2,3.17
+Crystal Palace,Mateta,FWD,i,0.0,Hamstring injury - Unknown return date,489,7,5,0,4.98
 Crystal Palace,Nketiah,FWD,a,100.0,,317,3,1,1,2.78
 Crystal Palace,Uche,FWD,u,0.0,has returned to Getafe CF,0,0,0,0,0.0
 Crystal Palace,McNeil,MID,a,,,585,6,0,0,1.27
@@ -266,7 +266,7 @@ Crystal Palace,Tomiyasu,DEF,a,100.0,,189,2,0,0,0.03
 Crystal Palace,Khalaili,DEF,a,100.0,,904,9,1,0,2.32
 Crystal Palace,Gozo,MID,a,,,36,0,0,0,0.47
 Crystal Palace,Ahanor,DEF,i,0.0,Hamstring injury - Expected back 6 Jan,160,2,0,0,0.01
-Crystal Palace,Chilwell,DEF,d,75.0,Leg injury - 75% chance of playing,314,3,1,0,0.38
+Crystal Palace,Chilwell,DEF,i,0.0,Calf injury - Unknown return date,314,3,1,0,0.38
 Crystal Palace,Timber,MID,i,0.0,Ankle injury - Expected back 2 Jan,598,7,0,2,0.89
 Crystal Palace,Osorio,MID,a,,,279,3,2,5,1.99
 Crystal Palace,Benetton,GK,a,,,0,0,0,0,0.0
@@ -410,12 +410,12 @@ Leeds,Perri,GK,u,0.0,Has joined Torino on loan for the rest of the season,0,0,0,
 Leeds,Bijol,DEF,a,,,259,3,0,0,0.13
 Leeds,Rodon,DEF,a,100.0,,218,3,0,0,0.16
 Leeds,Bogle,DEF,a,100.0,,1255,15,2,1,4.14
-Leeds,Gudmundsson,DEF,a,100.0,,1044,13,0,2,0.97
+Leeds,Gudmundsson,DEF,d,50.0,Groin injury - 50% chance of playing,1044,13,0,2,0.97
 Leeds,Justin,DEF,a,100.0,,1332,16,1,0,2.26
 Leeds,Bornauw,DEF,u,0.0,Has joined Hamburg SV on loan for the rest of the season,0,0,0,0,0.0
 Leeds,Muharemović,DEF,a,,,1440,16,0,2,1.59
-Leeds,Stach,MID,a,100.0,,799,7,1,0,2.33
-Leeds,Okafor,MID,i,0.0,Thigh injury - Expected back 1 Jan,735,10,4,0,2.11
+Leeds,Stach,MID,d,50.0,Knock - 50% chance of playing,799,7,1,0,2.33
+Leeds,Okafor,MID,d,50.0,Thigh injury - 50% chance of playing,735,10,4,0,2.11
 Leeds,Aaronson,MID,i,0.0,Foot injury - Unknown return date,379,3,1,0,0.29
 Leeds,Ampadu,MID,s,0.0,Suspended until 29 Dec,1440,16,0,3,1.82
 Leeds,Longstaff,MID,a,,,582,7,2,1,1.81
@@ -435,7 +435,7 @@ Leeds,Cresswell,MID,a,,,0,0,0,0,0.0
 Leeds,Cairns,GK,a,,,0,0,0,0,0.0
 Leeds,Zetterer,GK,a,,,0,0,0,0,0.0
 Leeds,Bard,DEF,a,,,189,1,0,0,0.34
-Leeds,Bahoya,MID,a,100.0,,12,0,0,0,0.05
+Leeds,Bahoya,MID,d,75.0,Groin injury - 75% chance of playing,12,0,0,0,0.05
 Liverpool,A.Becker,GK,a,,,1440,16,0,0,0.01
 Liverpool,Mamardashvili,GK,a,,,0,0,0,0,0.0
 Liverpool,Woodman,GK,a,,,0,0,0,0,0.0
@@ -449,7 +449,7 @@ Liverpool,Gomez,DEF,a,100.0,,107,1,0,0,0.11
 Liverpool,Bradley,DEF,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Liverpool,Lucky,DEF,a,,,0,0,0,0,0.0
 Liverpool,Jacquet,DEF,a,100.0,,1402,16,0,0,1.47
-Liverpool,Leoni,DEF,i,0.0,Knee injury - Expected back 30 Dec,0,0,0,0,0.0
+Liverpool,Leoni,DEF,d,50.0,Knee injury - 50% chance of playing,0,0,0,0,0.0
 Liverpool,Tsimikas,DEF,a,,,137,2,0,0,0.18
 Liverpool,Ramsay,DEF,u,0.0,Has joined St Mirren on loan for the rest of the season,0,0,0,0,0.0
 Liverpool,Wirtz,MID,a,100.0,,1321,16,3,8,7.39
@@ -549,8 +549,8 @@ Newcastle,Gillespie,GK,a,,,0,0,0,0,0.0
 Newcastle,Jaouen,GK,i,0.0,Hamstring injury - Unknown return date,0,0,0,0,0.0
 Newcastle,Thiaw,DEF,a,,,1255,14,1,1,1.72
 Newcastle,Schär,DEF,a,100.0,,210,2,0,0,0.16
-Newcastle,Botman,DEF,d,75.0,Back injury - 75% chance of playing,664,7,1,0,0.46
-Newcastle,Burn,DEF,d,75.0,Ankle injury - 75% chance of playing,777,9,0,0,0.74
+Newcastle,Botman,DEF,a,100.0,,664,7,1,0,0.46
+Newcastle,Burn,DEF,d,50.0,Ankle injury - 50% chance of playing,777,9,0,0,0.74
 Newcastle,Hall,DEF,a,100.0,,1439,16,1,2,2.28
 Newcastle,Livramento,DEF,i,0.0,Hamstring injury - Unknown return date,183,2,0,1,0.03
 Newcastle,A.Murphy,DEF,u,0.0,Has joined FC Kaiserslautern on loan for the rest of the season,0,0,0,0,0.0
@@ -598,8 +598,8 @@ Nott'm Forest,Hudson-Odoi,MID,a,100.0,,89,0,0,0,0.31
 Nott'm Forest,Ndoye,MID,a,100.0,,880,13,4,1,5.64
 Nott'm Forest,Hutchinson,MID,u,0.0,Has joined AC Milan on loan for the rest of the season,0,0,0,0,0.0
 Nott'm Forest,Bakwa,MID,u,0.0,Has joined Lille on loan for the rest of the season,0,0,0,0,0.0
-Nott'm Forest,McAtee,MID,i,0.0,Hamstring injury - Expected back 2 Jan,995,12,0,0,3.22
-Nott'm Forest,Dominguez,MID,i,0.0,Muscular injury - Expected back 30 Dec,74,1,0,0,0.01
+Nott'm Forest,McAtee,MID,d,75.0,Hamstring injury - 75% chance of playing,995,12,0,0,3.22
+Nott'm Forest,Dominguez,MID,d,75.0,Muscular injury - 75% chance of playing,74,1,0,0,0.01
 Nott'm Forest,I.Sangaré,MID,a,100.0,,321,2,0,1,0.32
 Nott'm Forest,Yates,MID,a,100.0,,379,5,1,0,0.7
 Nott'm Forest,Wood,FWD,i,0.0,Hamstring injury - Expected back 5 Jan,204,0,0,0,1.67
@@ -674,7 +674,7 @@ Sunderland,Rigg,MID,d,75.0,Unspecified injury - 75% chance of playing,520,6,0,0,
 Sunderland,Talbi,MID,i,0.0,Hamstring injury - Expected back 16 Jan,501,6,0,0,1.03
 Sunderland,Jocelin.T,MID,a,,,38,0,0,0,0.03
 Sunderland,N.Angulo,MID,a,,,757,10,1,1,1.18
-Sunderland,Brobbey,FWD,d,75.0,Hamstring injury - 75% chance of playing,664,8,3,1,4.35
+Sunderland,Brobbey,FWD,i,0.0,Unspecified injury - Unknown return date,664,8,3,1,4.35
 Sunderland,Isidor,FWD,d,75.0,Hamstring injury - 75% chance of playing,629,6,3,2,3.95
 Sunderland,Methalie,DEF,a,100.0,,108,1,0,0,0.04
 Sunderland,Ahoka,MID,a,,,651,6,0,0,0.95
