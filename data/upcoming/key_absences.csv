@@ -3,16 +3,13 @@ Aston Villa,Gomes,MID,s,0.0,Suspended until 2 Jan,748,9,2,2,1.15
 Aston Villa,Lindelöf,DEF,i,0.0,Hamstring injury - Expected back 2 Jan,1226,14,0,0,0.85
 Bournemouth,Truffert,DEF,s,0.0,Suspended until 2 Jan,1513,17,0,1,2.13
 Brighton,Dunk,DEF,i,0.0,Hip injury - Unknown return date,839,9,1,0,0.26
-Chelsea,Colwill,DEF,s,0.0,Suspended until 30 Dec,1230,14,2,0,2.06
-Coventry,Rudoni,MID,d,75.0,Shoulder injury - 75% chance of playing,1215,15,4,3,6.3
-Crystal Palace,Mitchell,DEF,d,50.0,Knee injury - 50% chance of playing,1098,13,2,0,1.87
 Everton,Grealish,MID,n,0.0,Ineligible to face parent club - Expected back 1 Jan,814,8,0,0,2.38
 Fulham,Bobb,MID,i,0.0,Groin injury - Expected back 16 Jan,805,11,1,1,3.89
 Fulham,King,MID,i,0.0,Ankle injury - Expected back 16 Jan,1063,13,2,2,3.77
 Hull,McBurnie,FWD,i,0.0,Thigh injury - Unknown return date,1204,14,7,4,5.63
 Hull,Giles,DEF,d,50.0,Calf injury - 50% chance of playing,934,10,0,2,0.85
 Hull,Mendy,DEF,d,75.0,Thigh injury - 75% chance of playing,1112,14,1,1,0.72
-Hull,Coyle,DEF,i,0.0,Concussion - Expected back 29 Dec,1027,14,0,0,0.49
+Hull,Coyle,DEF,d,25.0,Concussion - 25% chance of playing,1027,14,0,0,0.49
 Ipswich,Emersonn,FWD,d,75.0,Unspecified injury - 75% chance of playing,930,14,3,1,3.73
 Ipswich,Palacios,MID,i,0.0,Hamstring injury - Unknown return date,868,10,0,0,0.46
 Leeds,Stach,MID,d,50.0,Knock - 50% chance of playing,799,7,1,0,2.33
@@ -21,9 +18,10 @@ Liverpool,Barcola,MID,d,75.0,Unspecified injury - 75% chance of playing,897,11,1
 Liverpool,Gakpo,MID,d,75.0,Unspecified injury - 75% chance of playing,778,9,3,3,4.5
 Liverpool,Virgil,DEF,d,25.0,Knee injury - 25% chance of playing,1260,14,0,0,1.27
 Liverpool,Kerkez,DEF,s,0.0,Suspended until 2 Jan,1381,15,0,0,0.96
+Man United,Cunha,MID,d,75.0,Unspecified injury - 75% chance of playing,883,10,3,4,4.01
 Man United,Martinez,DEF,d,50.0,Unspecified injury - 50% chance of playing,791,10,0,0,1.17
 Newcastle,Thiaw,DEF,d,75.0,Head injury - 75% chance of playing,1326,15,1,1,1.73
-Nott'm Forest,McAtee,MID,d,75.0,Hamstring injury - 75% chance of playing,995,12,0,0,3.22
+Nott'm Forest,Jair Cunha,DEF,d,75.0,Knee injury - 75% chance of playing,1319,15,1,0,0.99
 Sunderland,E.Le Fée,MID,d,50.0,Knee injury - 50% chance of playing,1021,12,3,1,5.94
 Sunderland,Xhaka,MID,i,0.0,Calf injury - Unknown return date,813,10,0,1,1.97
 Sunderland,N.Angulo,MID,s,0.0,Suspended until 2 Jan,847,11,2,1,1.41
