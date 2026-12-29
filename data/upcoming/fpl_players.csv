@@ -10,7 +10,7 @@ Arsenal,Calafiori,DEF,a,100.0,,1088,14,1,3,2.51
 Arsenal,Hincapie,DEF,a,100.0,,374,2,1,0,0.54
 Arsenal,White,DEF,a,100.0,,811,11,0,5,2.12
 Arsenal,Mosquera,DEF,a,100.0,,168,2,0,0,0.01
-Arsenal,Saka,MID,i,0.0,Thigh injury - Expected back 30 Dec,596,7,3,0,4.83
+Arsenal,Saka,MID,i,0.0,Thigh injury - Expected back 2 Jan,596,7,3,0,4.83
 Arsenal,Rice,MID,a,100.0,,1301,15,0,6,3.92
 Arsenal,Eze,MID,a,,,554,5,2,1,2.33
 Arsenal,Ødegaard,MID,a,,,1383,17,5,2,7.85
@@ -175,7 +175,7 @@ Chelsea,Hato,DEF,i,0.0,Back injury - Unknown return date,412,6,0,3,0.24
 Chelsea,Colwill,DEF,a,100.0,,1230,14,2,0,2.06
 Chelsea,M.Sarr,DEF,u,0.0,Has joined Real Sociedad on loan for the rest of the season,0,0,0,0,0.0
 Chelsea,Acheampong,DEF,a,100.0,,1125,12,0,1,0.35
-Chelsea,Palestra,DEF,a,100.0,,330,4,0,0,0.3
+Chelsea,Palestra,DEF,i,0.0,Unspecified injury - Unknown return date,330,4,0,0,0.3
 Chelsea,Palmer,MID,a,100.0,,1438,16,4,6,5.91
 Chelsea,Neto,MID,a,,,1296,15,3,6,5.51
 Chelsea,Estêvão,MID,a,,,380,3,2,0,1.77
@@ -445,7 +445,7 @@ Liverpool,Woodman,GK,a,,,0,0,0,0,0.0
 Liverpool,Pecsi,GK,u,0.0,Has joined TSV Hartberg on loan for the rest of the season,0,0,0,0,0.0
 Liverpool,Jaros,GK,i,0.0,Knee injury - Unknown return date,0,0,0,0,0.0
 Liverpool,Davies,GK,a,,,0,0,0,0,0.0
-Liverpool,Virgil,DEF,d,25.0,Knee injury - 25% chance of playing,1260,14,0,0,1.27
+Liverpool,Virgil,DEF,d,50.0,Knee injury - 50% chance of playing,1260,14,0,0,1.27
 Liverpool,Frimpong,DEF,a,100.0,,381,4,0,0,1.1
 Liverpool,Kerkez,DEF,s,0.0,Suspended until 2 Jan,1381,15,0,0,0.96
 Liverpool,Gomez,DEF,a,100.0,,197,2,0,0,0.24
@@ -583,7 +583,7 @@ Newcastle,Mills,MID,a,,,0,0,0,0,0.0
 Newcastle,Thompson,MID,a,,,0,0,0,0,0.0
 Newcastle,Bernardinho Cá,FWD,a,,,0,0,0,0,0.0
 Nott'm Forest,Delap,FWD,a,100.0,,1150,14,5,2,5.97
-Nott'm Forest,Muñoz,DEF,a,,,1212,14,0,2,2.28
+Nott'm Forest,Muñoz,DEF,d,75.0,Knee injury - 75% chance of playing,1212,14,0,2,2.28
 Nott'm Forest,Sels,GK,a,,,1530,17,0,0,0.07
 Nott'm Forest,John,GK,a,,,0,0,0,0,0.0
 Nott'm Forest,N.Williams,DEF,a,100.0,,1353,15,1,1,2.51
@@ -603,13 +603,13 @@ Nott'm Forest,Ndoye,MID,a,100.0,,945,14,4,1,5.87
 Nott'm Forest,Hutchinson,MID,u,0.0,Has joined AC Milan on loan for the rest of the season,0,0,0,0,0.0
 Nott'm Forest,Bakwa,MID,u,0.0,Has joined Lille on loan for the rest of the season,0,0,0,0,0.0
 Nott'm Forest,McAtee,MID,a,100.0,,1019,12,0,0,3.31
-Nott'm Forest,Dominguez,MID,d,75.0,Muscular injury - 75% chance of playing,74,1,0,0,0.01
+Nott'm Forest,Dominguez,MID,a,100.0,,74,1,0,0,0.01
 Nott'm Forest,I.Sangaré,MID,a,100.0,,411,3,0,1,0.38
 Nott'm Forest,Yates,MID,a,100.0,,379,5,1,0,0.7
 Nott'm Forest,Wood,FWD,i,0.0,Hamstring injury - Expected back 5 Jan,204,0,0,0,1.67
 Nott'm Forest,Igor Jesus,FWD,a,100.0,,573,5,2,0,2.28
 Nott'm Forest,Kalimuendo,FWD,a,,,67,0,0,0,0.03
-Nott'm Forest,Schlager,MID,a,100.0,,1296,15,0,2,2.1
+Nott'm Forest,Schlager,MID,d,75.0,Knee injury - 75% chance of playing,1296,15,0,2,2.1
 Nott'm Forest,Diomande,DEF,a,,,793,9,0,0,0.92
 Nott'm Forest,Benda,GK,a,,,0,0,0,0,0.0
 Nott'm Forest,McDonnell,MID,a,,,0,0,0,0,0.0
@@ -621,7 +621,7 @@ Tottenham,Tonali,MID,a,100.0,,1327,15,0,1,3.54
 Tottenham,Vicario,GK,u,0.0,Has joined Juventus on loan for the rest of the season,0,0,0,0,0.0
 Tottenham,Austin,GK,a,,,0,0,0,0,0.0
 Tottenham,Kinsky,GK,a,,,1530,17,0,0,0.0
-Tottenham,Dubravka,GK,a,,,0,0,0,0,0.0
+Tottenham,Dubravka,GK,i,0.0,Knee injury - Expected back 3 Jan,0,0,0,0,0.0
 Tottenham,Senesi,DEF,a,,,358,3,0,0,0.18
 Tottenham,Pedro Porro,DEF,a,100.0,,825,10,0,1,2.86
 Tottenham,Romero,DEF,u,0.0,Has joined Atletico Madrid permanently,0,0,0,0,0.0
@@ -675,7 +675,7 @@ Sunderland,Xhaka,MID,i,0.0,Calf injury - Unknown return date,813,10,0,1,1.97
 Sunderland,Sadiki,MID,a,100.0,,1312,15,1,0,1.43
 Sunderland,Adingra,MID,u,0.0,Has joined Ajax on loan for the rest of the season,0,0,0,0,0.0
 Sunderland,Mundle,MID,i,0.0,Knee injury - Expected back 2 Jan,1,0,0,0,0.17
-Sunderland,Rigg,MID,d,75.0,Unspecified injury - 75% chance of playing,520,6,0,0,0.66
+Sunderland,Rigg,MID,d,50.0,Unspecified injury - 50% chance of playing,520,6,0,0,0.66
 Sunderland,Talbi,MID,i,0.0,Hamstring injury - Expected back 16 Jan,501,6,0,0,1.03
 Sunderland,Jocelin.T,MID,a,,,38,0,0,0,0.03
 Sunderland,N.Angulo,MID,s,0.0,Suspended until 2 Jan,847,11,2,1,1.41
