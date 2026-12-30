@@ -1,7 +1,7 @@
 fixture_id,kickoff,round,status,venue,home_team,away_team,home_goals,away_goals,home_logo,away_logo
-176,2026-12-29 19:30:00+00:00,Regular Season - 18,NS,,Hull,Leeds,,,https://resources.premierleague.com/premierleague/badges/100/t88.png,https://resources.premierleague.com/premierleague/badges/100/t2.png
-180,2026-12-29 19:30:00+00:00,Regular Season - 18,NS,,Tottenham,Brighton,,,https://resources.premierleague.com/premierleague/badges/100/t6.png,https://resources.premierleague.com/premierleague/badges/100/t36.png
-174,2026-12-29 20:15:00+00:00,Regular Season - 18,NS,,Everton,Man City,,,https://resources.premierleague.com/premierleague/badges/100/t11.png,https://resources.premierleague.com/premierleague/badges/100/t43.png
+176,2026-12-29 19:30:00+00:00,Regular Season - 18,FT,,Hull,Leeds,0.0,5.0,https://resources.premierleague.com/premierleague/badges/100/t88.png,https://resources.premierleague.com/premierleague/badges/100/t2.png
+180,2026-12-29 19:30:00+00:00,Regular Season - 18,FT,,Tottenham,Brighton,1.0,1.0,https://resources.premierleague.com/premierleague/badges/100/t6.png,https://resources.premierleague.com/premierleague/badges/100/t36.png
+174,2026-12-29 20:15:00+00:00,Regular Season - 18,FT,,Everton,Man City,0.0,0.0,https://resources.premierleague.com/premierleague/badges/100/t11.png,https://resources.premierleague.com/premierleague/badges/100/t43.png
 172,2026-12-30 19:30:00+00:00,Regular Season - 18,NS,,Coventry,Brentford,,,https://resources.premierleague.com/premierleague/badges/100/t9.png,https://resources.premierleague.com/premierleague/badges/100/t94.png
 173,2026-12-30 19:30:00+00:00,Regular Season - 18,NS,,Crystal Palace,Bournemouth,,,https://resources.premierleague.com/premierleague/badges/100/t31.png,https://resources.premierleague.com/premierleague/badges/100/t91.png
 175,2026-12-30 19:30:00+00:00,Regular Season - 18,NS,,Fulham,Arsenal,,,https://resources.premierleague.com/premierleague/badges/100/t54.png,https://resources.premierleague.com/premierleague/badges/100/t3.png
