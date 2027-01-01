@@ -80,7 +80,7 @@ Bournemouth,Tavernier,MID,a,,,1391,16,6,1,8.66
 Bournemouth,Scott,MID,a,100.0,,880,10,1,3,2.79
 Bournemouth,Kluivert,MID,a,100.0,,1010,13,4,4,6.13
 Bournemouth,Cook,MID,a,,,548,5,0,1,0.57
-Bournemouth,Gannon-Doak,MID,a,100.0,,105,0,0,0,0.42
+Bournemouth,Gannon-Doak,MID,i,0.0,Concussion - Expected back 5 Jan,105,0,0,0,0.42
 Bournemouth,Adams,MID,a,100.0,,1397,16,0,0,1.11
 Bournemouth,Brooks,MID,a,100.0,,199,1,1,0,1.74
 Bournemouth,Christie,MID,s,0.0,Suspended until 5 Jan,684,8,0,1,2.69
@@ -268,8 +268,8 @@ Crystal Palace,Tomiyasu,DEF,a,100.0,,189,2,0,0,0.03
 Crystal Palace,Khalaili,DEF,a,100.0,,1072,11,1,0,2.32
 Crystal Palace,Gozo,MID,a,,,50,0,0,0,0.56
 Crystal Palace,Ahanor,DEF,i,0.0,Hamstring injury - Expected back 6 Jan,160,2,0,0,0.01
-Crystal Palace,Chilwell,DEF,d,50.0,Calf injury - 50% chance of playing,314,3,1,0,0.38
-Crystal Palace,Timber,MID,i,0.0,Ankle injury - Expected back 2 Jan,598,7,0,2,0.89
+Crystal Palace,Chilwell,DEF,i,0.0,Calf injury - Expected back 24 Jan,314,3,1,0,0.38
+Crystal Palace,Timber,MID,d,50.0,Ankle injury - 50% chance of playing,598,7,0,2,0.89
 Crystal Palace,Osorio,MID,a,,,435,5,2,5,2.35
 Crystal Palace,Benetton,GK,a,,,0,0,0,0,0.0
 Crystal Palace,Benamar,DEF,a,,,0,0,0,0,0.0
@@ -337,7 +337,7 @@ Hull,Lo-Tutala,GK,u,0.0,Has joined Colchester United on loan for the rest of the
 Hull,Egan,DEF,a,,,1352,16,1,0,1.76
 Hull,Hughes,DEF,a,100.0,,45,0,0,0,0.0
 Hull,Ajayi,DEF,a,100.0,,1571,18,1,0,1.23
-Hull,Coyle,DEF,i,0.0,Concussion - Expected back 2 Jan,1027,14,0,0,0.49
+Hull,Coyle,DEF,d,75.0,Concussion - 75% chance of playing,1027,14,0,0,0.49
 Hull,Drameh,DEF,u,0.0,Has joined Genoa permanently,65,0,0,0,0.05
 Hull,Giles,DEF,a,100.0,,1024,11,0,2,0.91
 Hull,Jacob,DEF,u,0.0,Has joined Newport County on loan until January,0,0,0,0,0.0
@@ -590,7 +590,7 @@ Nott'm Forest,Sels,GK,a,,,1620,18,0,0,0.08
 Nott'm Forest,John,GK,a,,,0,0,0,0,0.0
 Nott'm Forest,N.Williams,DEF,a,100.0,,1443,16,1,2,2.68
 Nott'm Forest,Morato,DEF,u,0.0,Has joined West Ham on loan for the rest of the season,0,0,0,0,0.0
-Nott'm Forest,Milenković,DEF,a,100.0,,924,10,0,1,0.78
+Nott'm Forest,Milenković,DEF,d,75.0,Ankle injury - 75% chance of playing,924,10,0,1,0.78
 Nott'm Forest,Murillo,DEF,a,100.0,,1529,17,0,1,2.42
 Nott'm Forest,Aina,DEF,a,,,450,6,0,0,0.6
 Nott'm Forest,Jair Cunha,DEF,a,100.0,,1409,16,1,0,1.31
