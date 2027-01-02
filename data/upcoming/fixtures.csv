@@ -1,6 +1,6 @@
 fixture_id,kickoff,round,status,venue,home_team,away_team,home_goals,away_goals,home_logo,away_logo
-186,2027-01-01 20:00:00+00:00,Regular Season - 19,NS,,Leeds,Everton,,,https://resources.premierleague.com/premierleague/badges/100/t2.png,https://resources.premierleague.com/premierleague/badges/100/t11.png
-184,2027-01-02 12:30:00+00:00,Regular Season - 19,NS,,Brighton,Man United,,,https://resources.premierleague.com/premierleague/badges/100/t36.png,https://resources.premierleague.com/premierleague/badges/100/t1.png
+186,2027-01-01 20:00:00+00:00,Regular Season - 19,FT,,Leeds,Everton,3.0,1.0,https://resources.premierleague.com/premierleague/badges/100/t2.png,https://resources.premierleague.com/premierleague/badges/100/t11.png
+184,2027-01-02 12:30:00+00:00,Regular Season - 19,LIVE,,Brighton,Man United,0.0,0.0,https://resources.premierleague.com/premierleague/badges/100/t36.png,https://resources.premierleague.com/premierleague/badges/100/t1.png
 181,2027-01-02 15:00:00+00:00,Regular Season - 19,NS,,Arsenal,Ipswich,,,https://resources.premierleague.com/premierleague/badges/100/t3.png,https://resources.premierleague.com/premierleague/badges/100/t40.png
 183,2027-01-02 15:00:00+00:00,Regular Season - 19,NS,,Brentford,Crystal Palace,,,https://resources.premierleague.com/premierleague/badges/100/t94.png,https://resources.premierleague.com/premierleague/badges/100/t31.png
 187,2027-01-02 15:00:00+00:00,Regular Season - 19,NS,,Liverpool,Coventry,,,https://resources.premierleague.com/premierleague/badges/100/t14.png,https://resources.premierleague.com/premierleague/badges/100/t9.png
